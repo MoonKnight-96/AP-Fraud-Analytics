@@ -1,0 +1,25 @@
+check,severity,rows_failing,status
+"vendors: missing id, name or bank account",FAIL,0,PASS
+employees: missing id or name,FAIL,0,PASS
+invoices: approved by someone with no approval tier,FAIL,0,PASS
+"invoices: missing vendor, number, date, amount or approver",FAIL,0,PASS
+"payments: missing invoice, date, amount or poster",FAIL,0,PASS
+vendors: duplicate vendor_id,FAIL,0,PASS
+employees: duplicate employee_id,FAIL,0,PASS
+invoices: duplicate invoice_id,FAIL,0,PASS
+payments: duplicate payment_id,FAIL,0,PASS
+payments: more than one payment per invoice,WARN,0,PASS
+invoices: vendor not in vendor master,FAIL,0,PASS
+invoices: approver not in employee master,FAIL,0,PASS
+payments: invoice not found,FAIL,0,PASS
+payments: vendor differs from the invoice's vendor,FAIL,0,PASS
+employees: approval tier not in approval_limits,FAIL,0,PASS
+employees: approval limit differs from the approval matrix,FAIL,0,PASS
+invoices: date not a valid YYYY-MM-DD,FAIL,0,PASS
+payments: date not a valid YYYY-MM-DD,FAIL,0,PASS
+vendors: created date not a valid YYYY-MM-DD,FAIL,0,PASS
+invoices: amount zero or negative,FAIL,0,PASS
+payments: amount zero or negative,FAIL,0,PASS
+payments: amount differs from the invoice amount,WARN,0,PASS
+payments: paid before the invoice date,WARN,0,PASS
+invoices: dated outside FY2025,WARN,0,PASS

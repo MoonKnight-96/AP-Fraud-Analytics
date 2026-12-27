@@ -1,0 +1,8 @@
+payment_id,invoice_id,vendor_id,vendor_name,payment_date,created_date,created_by,days_before_setup,amount
+P001541,101894,V0114,Gulf Coast Fastener Co LP,2025-04-28,2025-06-25,E016,58,5153.0
+P001653,102126,V0114,Gulf Coast Fastener Co LP,2025-05-02,2025-06-25,E016,54,17816.0
+P001887,102309,V0114,Gulf Coast Fastener Co LP,2025-05-19,2025-06-25,E016,37,416.0
+P000622,100966,V0115,Palo Duro Janitorial Co,2025-03-07,2025-04-10,E016,34,1485.66
+P002227,102604,V0114,Gulf Coast Fastener Co LP,2025-06-04,2025-06-25,E016,21,632.0
+P000879,101185,V0115,Palo Duro Janitorial Co,2025-03-21,2025-04-10,E016,20,379.94
+P001087,101587,V0115,Palo Duro Janitorial Co,2025-04-01,2025-04-10,E016,9,831.99

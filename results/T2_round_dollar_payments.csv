@@ -1,0 +1,60 @@
+payment_id,invoice_id,vendor_id,vendor_name,payment_date,amount,description
+P000627,100363,V0100,Brazos Pneumatics LLC,2025-03-11,15000.0,Services rendered
+P004024,104283,V0064,Navasota Facility Services LLC,2025-09-16,15000.0,Services rendered
+P005407,105169,V0035,Red Oak Packaging LP,2025-12-04,15000.0,Services rendered
+P000240,100248,V0028,Hill Country Safety Products Corp,2025-02-13,12000.0,Services rendered
+P004375,104367,V0090,Wichita Packaging Inc,2025-10-07,12000.0,Services rendered
+P004578,104359,V0032,Frio Industrial Supply Co,2025-10-21,12000.0,Services rendered
+P005469,105208,V0052,Piney Woods Welding Supply LP,2025-12-09,12000.0,Services rendered
+P000615,100860,V0076,Brazos Welding Supply Inc,2025-03-06,10000.0,Services rendered
+P003712,103440,V0100,Brazos Pneumatics LLC,2025-09-02,10000.0,Services rendered
+P005291,105121,V0032,Frio Industrial Supply Co,2025-12-02,10000.0,Services rendered
+P002165,101960,V0089,San Saba Machine Works Inc,2025-06-03,9000.0,Services rendered
+P002692,102932,V0062,San Saba Abrasives Inc,2025-07-01,9000.0,Services rendered
+P003964,103747,V0070,Caddo Creek Tool & Die Corp,2025-09-16,9000.0,Services rendered
+P000006,100021,V0004,Mustang Creek Properties LP,2025-01-21,8000.0,Monthly lease - Plant 2
+P000333,100591,V0004,Mustang Creek Properties LP,2025-02-18,8000.0,Monthly lease - Plant 2
+P000842,101108,V0004,Mustang Creek Properties LP,2025-03-18,8000.0,Monthly lease - Plant 2
+P001396,101645,V0004,Mustang Creek Properties LP,2025-04-17,8000.0,Monthly lease - Plant 2
+P001971,102203,V0004,Mustang Creek Properties LP,2025-05-20,8000.0,Monthly lease - Plant 2
+P002376,102390,V0043,Gulf Coast Fastener Co LLC,2025-06-12,8000.0,Services rendered
+P002468,102733,V0004,Mustang Creek Properties LP,2025-06-17,8000.0,Monthly lease - Plant 2
+P002571,102785,V0036,Piney Woods Abrasives LLC,2025-06-24,8000.0,Services rendered
+P003005,103246,V0004,Mustang Creek Properties LP,2025-07-17,8000.0,Monthly lease - Plant 2
+P003537,103773,V0004,Mustang Creek Properties LP,2025-08-19,8000.0,Monthly lease - Plant 2
+P004068,104297,V0004,Mustang Creek Properties LP,2025-09-18,8000.0,Monthly lease - Plant 2
+P004212,104468,V0048,Cross Timbers Fastener Co LP,2025-09-25,8000.0,Services rendered
+P004560,104835,V0004,Mustang Creek Properties LP,2025-10-16,8000.0,Monthly lease - Plant 2
+P005144,105420,V0004,Mustang Creek Properties LP,2025-11-18,8000.0,Monthly lease - Plant 2
+P005631,105774,V0004,Mustang Creek Properties LP,2025-12-16,8000.0,Monthly lease - Plant 2
+P003305,103310,V0080,Sabine Facility Services LP,2025-08-07,7000.0,Services rendered
+P003534,103532,V0099,Pedernales Bearings Inc,2025-08-19,7000.0,Services rendered
+P002356,102356,V0077,Frio Freight LP,2025-06-12,6000.0,Services rendered
+P000085,100037,V0009,Marrow & Teague Legal LLP,2025-02-04,5000.0,Monthly legal retainer
+P000393,100178,V0052,Piney Woods Welding Supply LP,2025-02-25,5000.0,Services rendered
+P000588,100602,V0009,Marrow & Teague Legal LLP,2025-03-06,5000.0,Monthly legal retainer
+P001093,101087,V0009,Marrow & Teague Legal LLP,2025-04-03,5000.0,Monthly legal retainer
+P001098,101093,V0079,Red Oak Logistics Corp,2025-04-03,5000.0,Services rendered
+P001513,101531,V0065,Big Thicket Bearings Corp,2025-04-24,5000.0,Services rendered
+P001625,101637,V0009,Marrow & Teague Legal LLP,2025-05-01,5000.0,Monthly legal retainer
+P002186,102186,V0009,Marrow & Teague Legal LLP,2025-06-03,5000.0,Monthly legal retainer
+P002723,102720,V0009,Marrow & Teague Legal LLP,2025-07-03,5000.0,Monthly legal retainer
+P003235,103255,V0009,Marrow & Teague Legal LLP,2025-07-31,5000.0,Monthly legal retainer
+P003461,103718,V0040,Nueces Logistics Co,2025-08-14,5000.0,Services rendered
+P003609,103589,V0065,Big Thicket Bearings Corp,2025-08-26,5000.0,Services rendered
+P003754,103752,V0009,Marrow & Teague Legal LLP,2025-09-02,5000.0,Monthly legal retainer
+P004307,104306,V0009,Marrow & Teague Legal LLP,2025-10-02,5000.0,Monthly legal retainer
+P004847,104834,V0009,Marrow & Teague Legal LLP,2025-11-04,5000.0,Monthly legal retainer
+P005423,105429,V0009,Marrow & Teague Legal LLP,2025-12-04,5000.0,Monthly legal retainer
+P005722,105564,V0046,Guadalupe Safety Products Inc,2025-12-30,5000.0,Services rendered
+P005781,105775,V0009,Marrow & Teague Legal LLP,2026-01-06,5000.0,Monthly legal retainer
+P003324,103578,V0044,Guadalupe Hydraulics LLC,2025-08-07,4000.0,Services rendered
+P004334,104124,V0051,Leon Pneumatics Inc,2025-10-07,4000.0,Services rendered
+P005380,105603,V0030,Pecos Logistics LP,2025-12-02,4000.0,Services rendered
+P000138,100102,V0045,Big Thicket Janitorial Inc,2025-02-06,3000.0,Services rendered
+P000908,100880,V0043,Gulf Coast Fastener Co LLC,2025-03-25,3000.0,Services rendered
+P001814,101811,V0110,Palo Duro Safety Products Co,2025-05-13,3000.0,Services rendered
+P002864,102881,V0041,Brazos Welding Supply LP,2025-07-10,3000.0,Services rendered
+P005024,105050,V0098,Caddo Creek Electrical Services LLC,2025-11-13,2000.0,Services rendered
+P005069,104848,V0089,San Saba Machine Works Inc,2025-11-18,1000.0,Services rendered
+P005306,105290,V0077,Frio Freight LP,2025-12-02,1000.0,Services rendered

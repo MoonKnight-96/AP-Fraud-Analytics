@@ -1,0 +1,29 @@
+vendor_id,vendor_name,invoices,chi_square,mad,share_7_to_9,result
+V0003,Medina Machine Works LP,95,208.2,0.1359,0.589,FLAG
+V0090,Wichita Packaging Inc,302,18.3,0.0247,0.142,ok
+V0094,Sabine Hydraulics LLC,96,16.6,0.0364,0.24,ok
+V0101,Pecos Pneumatics LP,164,13.9,0.0219,0.207,ok
+V0042,San Saba Hydraulics Inc,83,13.8,0.0285,0.217,ok
+V0011,Big Thicket Freight Corp,174,12.4,0.0226,0.167,ok
+V0025,Pecos Office Supply LP,176,11.9,0.0205,0.085,ok
+V0024,Guadalupe Industrial Supply Corp,56,11.2,0.0376,0.214,ok
+V0005,Caddo Creek Bearings Co,145,11.1,0.0219,0.11,ok
+V0001,Blackland Welding Supply Co,203,10.7,0.0207,0.177,ok
+V0079,Red Oak Logistics Corp,173,9.7,0.0214,0.162,ok
+V0032,Frio Industrial Supply Co,75,9.6,0.0332,0.2,ok
+V0107,Concho Safety Products LLC,55,9.5,0.0219,0.218,ok
+V0077,Frio Freight LP,69,9.3,0.0278,0.087,ok
+V0098,Caddo Creek Electrical Services LLC,66,8.7,0.0293,0.076,ok
+V0038,Pedernales Machine Works Corp,193,7.5,0.0172,0.171,ok
+V0084,Red Oak Safety Products Co,86,7.4,0.03,0.151,ok
+V0043,Gulf Coast Fastener Co LLC,236,7.1,0.0147,0.165,ok
+V0012,Wichita Fastener Co LLC,222,7.0,0.0157,0.194,ok
+V0110,Palo Duro Safety Products Co,117,7.0,0.0164,0.171,ok
+V0057,Sabine Machine Works LLC,52,6.8,0.0298,0.173,ok
+V0069,Piney Woods Office Supply LLC,282,5.8,0.0114,0.128,ok
+V0095,Big Thicket Logistics Corp,69,5.5,0.0233,0.159,ok
+V0020,Piney Woods Machine Works Inc,100,5.5,0.023,0.12,ok
+V0039,Sabine Abrasives LP,160,5.3,0.0183,0.169,ok
+V0085,Palo Duro Bearings Corp,53,4.0,0.0243,0.113,ok
+V0015,Frio Hydraulics Corp,69,3.9,0.0213,0.116,ok
+V0058,Sabine Hydraulics LP,224,3.2,0.0118,0.17,ok

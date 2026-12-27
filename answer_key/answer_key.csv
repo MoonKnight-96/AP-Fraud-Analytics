@@ -1,0 +1,127 @@
+pattern,entity_type,entity_id,detail
+duplicate_invoice,invoice,102327,"copy of invoice number TX-45062, billed again as TX-45062A"
+duplicate_invoice,invoice,102600,"copy of invoice number A-11896, billed again as A11896"
+duplicate_invoice,invoice,103638,"copy of invoice number 10803, billed again as 10803A"
+duplicate_invoice,invoice,103556,"copy of invoice number TX-31395, billed again as TX 31395"
+duplicate_invoice,invoice,102805,"copy of invoice number A-17671, billed again as A-17671A"
+duplicate_invoice,invoice,100326,"copy of invoice number 041354, billed again as 0041354"
+duplicate_invoice,invoice,103891,"copy of invoice number TX-37754, billed again as TX-37754A"
+duplicate_invoice,invoice,103297,"copy of invoice number 040512, billed again as O40512"
+duplicate_invoice,invoice,100831,"copy of invoice number 34805, billed again as 348O5"
+duplicate_invoice,invoice,102323,"copy of invoice number TX-32638, billed again as TX32638"
+duplicate_invoice,invoice,101724,"copy of invoice number 16219, billed again as 16219-1"
+duplicate_invoice,invoice,101368,"copy of invoice number 11386, billed again as 11386-1"
+duplicate_invoice,invoice,104515,"copy of invoice number TX-32911, billed again as TX-32911-1"
+duplicate_invoice,invoice,101522,"copy of invoice number 51536, billed again as 51536A"
+duplicate_invoice,invoice,104034,"copy of invoice number BL35052, billed again as BL35O52"
+duplicate_invoice,invoice,100574,"copy of invoice number INV-10123, billed again as INV 10123"
+duplicate_invoice,invoice,103189,"copy of invoice number INV-36203, billed again as INV36203"
+duplicate_invoice,invoice,103896,"copy of invoice number 34916, billed again as 34916A"
+duplicate_invoice,invoice,102204,"copy of invoice number A-21336, billed again as A21336"
+duplicate_invoice,invoice,105027,"copy of invoice number BL10882, billed again as BL10882-1"
+round_dollar,payment,P005407,fictitious round amount 15000
+round_dollar,payment,P002165,fictitious round amount 9000
+round_dollar,payment,P005291,fictitious round amount 10000
+round_dollar,payment,P000627,fictitious round amount 15000
+round_dollar,payment,P003461,fictitious round amount 5000
+round_dollar,payment,P002864,fictitious round amount 3000
+round_dollar,payment,P000393,fictitious round amount 5000
+round_dollar,payment,P000240,fictitious round amount 12000
+round_dollar,payment,P003534,fictitious round amount 7000
+round_dollar,payment,P004578,fictitious round amount 12000
+round_dollar,payment,P002571,fictitious round amount 8000
+round_dollar,payment,P002692,fictitious round amount 9000
+round_dollar,payment,P005024,fictitious round amount 2000
+round_dollar,payment,P003712,fictitious round amount 10000
+round_dollar,payment,P004375,fictitious round amount 12000
+round_dollar,payment,P005306,fictitious round amount 1000
+round_dollar,payment,P005069,fictitious round amount 1000
+round_dollar,payment,P000615,fictitious round amount 10000
+round_dollar,payment,P005380,fictitious round amount 4000
+round_dollar,payment,P003964,fictitious round amount 9000
+round_dollar,payment,P004024,fictitious round amount 15000
+round_dollar,payment,P002376,fictitious round amount 8000
+round_dollar,payment,P001513,fictitious round amount 5000
+round_dollar,payment,P000908,fictitious round amount 3000
+round_dollar,payment,P005469,fictitious round amount 12000
+round_dollar,payment,P001814,fictitious round amount 3000
+round_dollar,payment,P002356,fictitious round amount 6000
+round_dollar,payment,P000138,fictitious round amount 3000
+round_dollar,payment,P003324,fictitious round amount 4000
+round_dollar,payment,P001098,fictitious round amount 5000
+round_dollar,payment,P003305,fictitious round amount 7000
+round_dollar,payment,P005722,fictitious round amount 5000
+round_dollar,payment,P004334,fictitious round amount 4000
+round_dollar,payment,P003609,fictitious round amount 5000
+round_dollar,payment,P004212,fictitious round amount 8000
+weekend_holiday,payment,P000623,posted 2025-03-08 (Sat) by E017
+weekend_holiday,payment,P002470,posted 2025-06-19 (Thu) by E017
+weekend_holiday,payment,P001540,posted 2025-04-26 (Sat) by E017
+weekend_holiday,payment,P000257,posted 2025-02-15 (Sat) by E017
+weekend_holiday,payment,P005567,posted 2025-12-13 (Sat) by E017
+weekend_holiday,payment,P000159,posted 2025-02-08 (Sat) by E017
+weekend_holiday,payment,P004566,posted 2025-10-18 (Sat) by E017
+weekend_holiday,payment,P005270,posted 2025-11-30 (Sun) by E017
+weekend_holiday,payment,P002266,posted 2025-06-07 (Sat) by E017
+weekend_holiday,payment,P001143,posted 2025-04-05 (Sat) by E017
+weekend_holiday,payment,P002026,posted 2025-05-26 (Mon) by E017
+weekend_holiday,payment,P004451,posted 2025-10-12 (Sun) by E017
+weekend_holiday,payment,P005713,posted 2025-12-25 (Thu) by E017
+weekend_holiday,payment,P003467,posted 2025-08-17 (Sun) by E017
+weekend_holiday,payment,P002635,posted 2025-06-29 (Sun) by E017
+weekend_holiday,payment,P005715,posted 2025-12-27 (Sat) by E017
+weekend_holiday,payment,P002395,posted 2025-06-14 (Sat) by E017
+weekend_holiday,payment,P002471,posted 2025-06-21 (Sat) by E017
+weekend_holiday,payment,P004947,posted 2025-11-09 (Sun) by E017
+weekend_holiday,payment,P005714,posted 2025-12-25 (Thu) by E017
+weekend_holiday,payment,P003252,posted 2025-08-02 (Sat) by E017
+weekend_holiday,payment,P003948,posted 2025-09-14 (Sun) by E017
+weekend_holiday,payment,P000064,posted 2025-02-02 (Sun) by E017
+weekend_holiday,payment,P003253,posted 2025-08-02 (Sat) by E017
+weekend_holiday,payment,P001654,posted 2025-05-03 (Sat) by E017
+weekend_holiday,payment,P001144,posted 2025-04-05 (Sat) by E017
+weekend_holiday,payment,P005716,posted 2025-12-27 (Sat) by E017
+weekend_holiday,payment,P004082,posted 2025-09-20 (Sat) by E017
+split_under_limit,invoice,104844,"scheme 1: 4 invoices by E006, limit 10000"
+split_under_limit,invoice,104821,"scheme 1: 4 invoices by E006, limit 10000"
+split_under_limit,invoice,104786,"scheme 1: 4 invoices by E006, limit 10000"
+split_under_limit,invoice,104812,"scheme 1: 4 invoices by E006, limit 10000"
+split_under_limit,invoice,105031,"scheme 2: 2 invoices by E006, limit 10000"
+split_under_limit,invoice,105020,"scheme 2: 2 invoices by E006, limit 10000"
+split_under_limit,invoice,101117,"scheme 3: 3 invoices by E006, limit 10000"
+split_under_limit,invoice,101084,"scheme 3: 3 invoices by E006, limit 10000"
+split_under_limit,invoice,101096,"scheme 3: 3 invoices by E006, limit 10000"
+split_under_limit,invoice,101260,"scheme 4: 2 invoices by E006, limit 10000"
+split_under_limit,invoice,101288,"scheme 4: 2 invoices by E006, limit 10000"
+split_under_limit,invoice,104309,"scheme 5: 3 invoices by E006, limit 10000"
+split_under_limit,invoice,104310,"scheme 5: 3 invoices by E006, limit 10000"
+split_under_limit,invoice,104312,"scheme 5: 3 invoices by E006, limit 10000"
+split_under_limit,invoice,100718,"scheme 6: 4 invoices by E006, limit 10000"
+split_under_limit,invoice,100665,"scheme 6: 4 invoices by E006, limit 10000"
+split_under_limit,invoice,100705,"scheme 6: 4 invoices by E006, limit 10000"
+split_under_limit,invoice,100670,"scheme 6: 4 invoices by E006, limit 10000"
+split_under_limit,invoice,103539,"scheme 7: 4 invoices by E006, limit 10000"
+split_under_limit,invoice,103425,"scheme 7: 4 invoices by E006, limit 10000"
+split_under_limit,invoice,103526,"scheme 7: 4 invoices by E006, limit 10000"
+split_under_limit,invoice,103480,"scheme 7: 4 invoices by E006, limit 10000"
+split_under_limit,invoice,101939,"scheme 8: 2 invoices by E012, limit 2500"
+split_under_limit,invoice,101985,"scheme 8: 2 invoices by E012, limit 2500"
+split_under_limit,invoice,104683,"scheme 9: 3 invoices by E012, limit 2500"
+split_under_limit,invoice,104636,"scheme 9: 3 invoices by E012, limit 2500"
+split_under_limit,invoice,104680,"scheme 9: 3 invoices by E012, limit 2500"
+split_under_limit,invoice,100367,"scheme 10: 2 invoices by E012, limit 2500"
+split_under_limit,invoice,100464,"scheme 10: 2 invoices by E012, limit 2500"
+split_under_limit,invoice,103295,"scheme 11: 3 invoices by E012, limit 2500"
+split_under_limit,invoice,103298,"scheme 11: 3 invoices by E012, limit 2500"
+split_under_limit,invoice,103306,"scheme 11: 3 invoices by E012, limit 2500"
+vendor_employee_match,vendor,V0111,bank match with employee E016
+vendor_employee_match,vendor,V0112,address match with employee E034
+vendor_employee_match,vendor,V0113,both match with employee E020
+paid_before_vendor_created,payment,P001887,"paid 2025-05-19, vendor created 2025-06-25"
+paid_before_vendor_created,payment,P002227,"paid 2025-06-04, vendor created 2025-06-25"
+paid_before_vendor_created,payment,P001541,"paid 2025-04-28, vendor created 2025-06-25"
+paid_before_vendor_created,payment,P001653,"paid 2025-05-02, vendor created 2025-06-25"
+paid_before_vendor_created,payment,P000879,"paid 2025-03-21, vendor created 2025-04-10"
+paid_before_vendor_created,payment,P001087,"paid 2025-04-01, vendor created 2025-04-10"
+paid_before_vendor_created,payment,P000622,"paid 2025-03-07, vendor created 2025-04-10"
+benford_vendor,vendor,V0003,"fabricated amounts, first digits skewed to 4 and 7-9"

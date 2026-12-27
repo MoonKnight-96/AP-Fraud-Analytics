@@ -1,0 +1,116 @@
+vendor_id,vendor_name,address_line1,address_line2,city,state,zip,bank_account,payment_terms_days,created_date,created_by,status
+V0001,Blackland Welding Supply Co,1140 Live Oak Crossing Drive,,Arlington,TX,76024,FAKEBK-3230-57005604,45,2015-12-03,E018,Active
+V0002,Frio Abrasives LLC,1351 Pecan Hollow St,Bldg B,Plano,TX,75060,FAKEBK-5878-99355126,30,2024-01-05,E016,Active
+V0003,Medina Machine Works LP,7605 Cedar Draw Road,,Irving,TX,75002,FAKEBK-8829-25460832,30,2017-10-08,E016,Active
+V0004,Mustang Creek Properties LP,6944 Pecan Hollow Ln,Bldg A,Plano,TX,75052,FAKEBK-2726-44029004,15,2021-12-18,E016,Active
+V0005,Caddo Creek Bearings Co,6189 Prairie Lark Blvd,,Arlington,TX,76079,FAKEBK-3232-31662894,45,2020-03-04,E017,Active
+V0006,Brazos Fastener Co LP,8170 Sotol Springs Ln,Ste 663,Plano,TX,75038,FAKEBK-4686-85099287,30,2015-06-04,E018,Active
+V0007,Navasota Bearings Inc,6577 Live Oak Crossing Lane,,Fort Worth,TX,76120,FAKEBK-2167-31752909,30,2015-01-02,E016,Active
+V0008,Trinity Bend Abrasives LP,2919 Bluebonnet Ridge Dr,Ste 752,Plano,TX,75093,FAKEBK-4084-10553082,15,2017-03-02,E016,Active
+V0009,Marrow & Teague Legal LLP,8779 Red Mesa Ln,,Irving,TX,75031,FAKEBK-8982-38607894,30,2018-06-12,E017,Active
+V0010,Concho Machine Works LP,570 Sotol Springs Road,Bldg A,Fort Worth,TX,76112,FAKEBK-2446-58984040,30,2020-01-18,E016,Active
+V0011,Big Thicket Freight Corp,4646 Prairie Lark St,Ste 473,Plano,TX,75028,FAKEBK-7383-35049231,15,2024-02-17,E018,Active
+V0012,Wichita Fastener Co LLC,5229 Live Oak Crossing Dr,Ste 310,Fort Worth,TX,76115,FAKEBK-7243-93725963,30,2015-04-29,E017,Active
+V0013,Piney Woods Steel & Alloy Co,752 Sycamore Fork Avenue,,Dallas,TX,75299,FAKEBK-4740-86779180,30,2021-05-20,E018,Active
+V0014,Angelina Safety Products LLC,9884 Prairie Lark Dr,,Dallas,TX,75291,FAKEBK-6244-76007972,45,2021-07-18,E017,Active
+V0015,Frio Hydraulics Corp,9332 Mesquite Bend Dr,,Garland,TX,75021,FAKEBK-2332-17502862,30,2021-10-07,E018,Active
+V0016,Gulf Coast Hydraulics Corp,4434 Wichita Plain Boulevard,Ste 471,Garland,TX,75097,FAKEBK-8300-35280611,45,2016-04-20,E017,Active
+V0017,Caprock Fastener Co LP,7249 Sycamore Fork Road,Ste 419,Arlington,TX,76079,FAKEBK-1986-69040240,15,2021-07-19,E016,Active
+V0018,Bosque Industrial Supply LP,2200 Ross Avenue,Ste 300,Dallas,TX,75201,FAKEBK-5868-92174413,45,2020-12-25,E018,Active
+V0019,Hill Country Industrial Supply Corp,4012 Caliche Blvd,,Irving,TX,75098,FAKEBK-7163-11205633,15,2021-03-05,E017,Active
+V0020,Piney Woods Machine Works Inc,6016 Limestone Gap Street,,Arlington,TX,76014,FAKEBK-6235-53063224,30,2018-08-26,E018,Active
+V0021,Trinity Bend Safety Products Corp,4035 Wichita Plain Blvd,Bldg C,Dallas,TX,75236,FAKEBK-8215-55649298,30,2020-06-08,E017,Active
+V0022,Piney Woods Logistics Co,7923 Wichita Plain Avenue,Bldg B,Dallas,TX,75267,FAKEBK-9499-94241040,30,2022-08-04,E018,Active
+V0023,Hill Country Bearings LLC,6474 Agarita Drive,Ste 354,Richardson,TX,75008,FAKEBK-2413-21050903,30,2015-09-11,E016,Active
+V0024,Guadalupe Industrial Supply Corp,4679 Agarita Street,Ste 485,Fort Worth,TX,76158,FAKEBK-4027-91456414,45,2021-05-20,E016,Active
+V0025,Pecos Office Supply LP,4990 Sycamore Fork St,,Fort Worth,TX,76171,FAKEBK-5480-99541231,15,2022-12-28,E017,Active
+V0026,Neches Safety Products Corp,4578 Sotol Springs Ave,,Garland,TX,75092,FAKEBK-2352-39546827,30,2015-02-11,E017,Active
+V0027,Trinity Bend Facility Services Corp,8662 Wichita Plain Avenue,,Irving,TX,75005,FAKEBK-8569-94561769,45,2018-09-23,E018,Active
+V0028,Hill Country Safety Products Corp,1970 Indigo Flats Street,,Fort Worth,TX,76133,FAKEBK-1012-90258148,30,2018-05-19,E017,Active
+V0029,Post Oak Pneumatics LP,261 Mustang Creek Lane,,Richardson,TX,75085,FAKEBK-4520-94730013,30,2017-07-24,E017,Active
+V0030,Pecos Logistics LP,1535 Agarita Boulevard,,Dallas,TX,75213,FAKEBK-5756-31835967,15,2022-06-26,E018,Active
+V0031,Concho Facility Services Inc,1452 Horned Lark St,,Denton,TX,76220,FAKEBK-8149-24692145,15,2015-01-14,E017,Active
+V0032,Frio Industrial Supply Co,8345 Sweetgum Trace St,,Irving,TX,75092,FAKEBK-5644-45577124,45,2017-02-07,E018,Active
+V0033,Pecos Abrasives LLC,7517 Sotol Springs Street,,Dallas,TX,75264,FAKEBK-5854-82530274,30,2019-06-27,E018,Active
+V0034,Cross Timbers Safety Products Inc,5728 Red Mesa Rd,,Denton,TX,76254,FAKEBK-8970-72172862,30,2021-05-17,E017,Active
+V0035,Red Oak Packaging LP,5109 Cedar Draw Blvd,,Arlington,TX,76030,FAKEBK-2306-47914819,45,2020-03-16,E016,Active
+V0036,Piney Woods Abrasives LLC,2842 Mustang Creek Lane,Bldg A,Garland,TX,75064,FAKEBK-4713-62815078,15,2016-11-13,E016,Active
+V0037,Piney Woods Tool & Die LP,243 Red Mesa Lane,,Richardson,TX,75063,FAKEBK-5497-15985937,45,2023-04-12,E018,Active
+V0038,Pedernales Machine Works Corp,8092 Sotol Springs Blvd,Bldg B,Richardson,TX,75005,FAKEBK-6118-28001523,15,2021-07-03,E016,Active
+V0039,Sabine Abrasives LP,9557 Bluebonnet Ridge Boulevard,Bldg B,Garland,TX,75007,FAKEBK-8043-18791071,30,2023-08-15,E017,Active
+V0040,Nueces Logistics Co,611 Limestone Gap St,Bldg C,Denton,TX,76255,FAKEBK-8654-64906783,15,2022-06-10,E016,Active
+V0041,Brazos Welding Supply LP,4677 Live Oak Crossing Road,,Richardson,TX,75020,FAKEBK-8403-82954909,30,2020-07-16,E016,Active
+V0042,San Saba Hydraulics Inc,3565 Live Oak Crossing Lane,,Fort Worth,TX,76161,FAKEBK-5474-45740842,45,2018-12-09,E016,Active
+V0043,Gulf Coast Fastener Co LLC,5051 Limestone Gap Rd,,Plano,TX,75037,FAKEBK-9098-69261286,30,2019-09-11,E017,Active
+V0044,Guadalupe Hydraulics LLC,9803 Caliche St,,Garland,TX,75021,FAKEBK-8430-77470651,15,2023-03-23,E016,Active
+V0045,Big Thicket Janitorial Inc,366 Caliche Boulevard,,Dallas,TX,75226,FAKEBK-9276-58295550,30,2015-05-01,E016,Active
+V0046,Guadalupe Safety Products Inc,8081 Sweetgum Trace Rd,,Dallas,TX,75287,FAKEBK-6961-67826033,45,2015-06-05,E018,Active
+V0047,Pecos Pneumatics Inc,8960 Prairie Lark Street,,Plano,TX,75001,FAKEBK-2042-43838588,45,2023-07-25,E016,Active
+V0048,Cross Timbers Fastener Co LP,7380 Bois d'Arc St,,Plano,TX,75018,FAKEBK-6323-53748454,15,2018-05-30,E016,Active
+V0049,Navasota Safety Products LLC,7690 Limestone Gap Blvd,,Garland,TX,75072,FAKEBK-5177-61766606,15,2023-07-15,E016,Active
+V0050,San Saba Facility Services LLC,3134 Pecan Hollow Lane,,Richardson,TX,75010,FAKEBK-4781-20876046,15,2023-03-07,E016,Active
+V0051,Leon Pneumatics Inc,6782 Live Oak Crossing Rd,,Plano,TX,75043,FAKEBK-4100-29025792,45,2020-03-04,E016,Active
+V0052,Piney Woods Welding Supply LP,5464 Juniper Bluff Street,Bldg C,Plano,TX,75073,FAKEBK-4473-83349426,45,2019-09-07,E017,Active
+V0053,Pedernales Freight LP,7595 Mustang Creek Lane,Bldg A,Plano,TX,75028,FAKEBK-7361-61342901,30,2020-03-23,E017,Active
+V0054,Piney Woods Freight Co,7635 Wichita Plain Street,,Arlington,TX,76054,FAKEBK-6703-65627107,30,2019-01-21,E017,Active
+V0055,Trinity Bend IT Solutions Inc,9130 Coyote Run St,,Denton,TX,76212,FAKEBK-4688-56649716,30,2018-12-22,E017,Active
+V0056,Palo Duro Packaging LLC,1670 Sweetgum Trace Drive,,Richardson,TX,75059,FAKEBK-6915-26722351,30,2015-06-30,E018,Active
+V0057,Sabine Machine Works LLC,7739 Prairie Lark St,,Garland,TX,75089,FAKEBK-6732-87690077,15,2019-08-29,E016,Active
+V0058,Sabine Hydraulics LP,630 Juniper Bluff Lane,Bldg B,Fort Worth,TX,76165,FAKEBK-1483-48496926,45,2023-05-12,E017,Active
+V0059,Leon Machine Works Co,3335 Limestone Gap Blvd,,Dallas,TX,75230,FAKEBK-4177-36064229,45,2015-08-13,E018,Active
+V0060,Guadalupe Facility Services Corp,9597 Cedar Draw Rd,,Dallas,TX,75244,FAKEBK-3356-61094066,45,2019-01-01,E017,Active
+V0061,Medina Machine Works Inc,8192 Wichita Plain St,,Richardson,TX,75038,FAKEBK-3368-98706326,15,2017-05-23,E018,Active
+V0062,San Saba Abrasives Inc,1350 Coyote Run Rd,Bldg C,Richardson,TX,75084,FAKEBK-3278-27026445,15,2022-03-29,E016,Active
+V0063,Gulf Coast Welding Supply LLC,6576 Live Oak Crossing St,Ste 695,Plano,TX,75016,FAKEBK-7085-15301327,30,2015-02-03,E018,Active
+V0064,Navasota Facility Services LLC,2165 Bluebonnet Ridge Street,Ste 820,Irving,TX,75075,FAKEBK-8662-44651022,15,2019-12-09,E017,Active
+V0065,Big Thicket Bearings Corp,5859 Bois d'Arc Ln,,Denton,TX,76287,FAKEBK-6194-81946029,30,2020-01-21,E017,Active
+V0066,San Saba Freight Inc,1537 Bois d'Arc Boulevard,,Dallas,TX,75262,FAKEBK-4559-16495470,30,2022-09-04,E016,Active
+V0067,Caddo Creek Packaging LP,7449 Bluebonnet Ridge Rd,Ste 807,Richardson,TX,75020,FAKEBK-6554-86227862,45,2016-12-27,E016,Active
+V0068,Frio Tool & Die LLC,9575 Bluebonnet Ridge Boulevard,,Richardson,TX,75069,FAKEBK-9233-95913863,30,2016-06-19,E016,Active
+V0069,Piney Woods Office Supply LLC,1714 Limestone Gap Road,,Arlington,TX,76046,FAKEBK-4903-58278965,30,2017-08-26,E017,Active
+V0070,Caddo Creek Tool & Die Corp,2723 Limestone Gap Blvd,,Dallas,TX,75217,FAKEBK-1913-45638117,45,2016-10-05,E018,Active
+V0071,Concho Electrical Services Corp,1093 Sycamore Fork Avenue,,Plano,TX,75086,FAKEBK-9253-13518399,30,2020-09-21,E016,Active
+V0072,Navasota Janitorial Corp,7753 Limestone Gap Drive,Bldg B,Denton,TX,76215,FAKEBK-6409-94102597,30,2021-01-20,E016,Active
+V0073,Llano Tool & Die LP,852 Bois d'Arc Blvd,,Arlington,TX,76037,FAKEBK-9251-22010718,45,2015-03-01,E018,Active
+V0074,Lampasas Packaging LP,7468 Bluebonnet Ridge Avenue,Ste 552,Garland,TX,75005,FAKEBK-2827-14813295,30,2021-05-29,E018,Active
+V0075,Blackland Electrical Services LP,9671 Sotol Springs Drive,,Irving,TX,75021,FAKEBK-4088-77735595,45,2023-06-22,E017,Active
+V0076,Brazos Welding Supply Inc,8697 Live Oak Crossing Ln,,Fort Worth,TX,76134,FAKEBK-4899-49101491,15,2021-12-30,E017,Active
+V0077,Frio Freight LP,7787 Sotol Springs St,,Plano,TX,75043,FAKEBK-2282-73860853,30,2015-02-27,E017,Active
+V0078,Gulf Coast Welding Supply LP,231 Mesquite Bend Avenue,,Fort Worth,TX,76123,FAKEBK-9238-29608908,30,2016-04-24,E017,Active
+V0079,Red Oak Logistics Corp,6910 Mustang Creek Street,Bldg B,Plano,TX,75091,FAKEBK-6293-28333668,30,2017-12-07,E018,Active
+V0080,Sabine Facility Services LP,7742 Coyote Run Lane,Bldg B,Fort Worth,TX,76150,FAKEBK-3630-92850433,30,2019-01-16,E016,Active
+V0081,San Saba Janitorial Inc,1163 Live Oak Crossing Drive,Bldg A,Dallas,TX,75243,FAKEBK-7846-58607948,15,2018-12-19,E016,Active
+V0082,Big Thicket Fastener Co Inc,2738 Juniper Bluff Avenue,Bldg B,Irving,TX,75011,FAKEBK-6739-43613571,15,2020-08-06,E017,Active
+V0083,Medina IT Solutions Corp,6455 Sycamore Fork Dr,Bldg A,Irving,TX,75034,FAKEBK-5940-28831118,15,2016-03-23,E016,Active
+V0084,Red Oak Safety Products Co,4385 Indigo Flats Lane,Ste 666,Irving,TX,75004,FAKEBK-7611-15429973,30,2016-08-09,E016,Active
+V0085,Palo Duro Bearings Corp,346 Sotol Springs Road,Bldg C,Fort Worth,TX,76196,FAKEBK-8760-15509601,30,2020-01-19,E018,Active
+V0086,Llano Pneumatics Co,7453 Pecan Hollow Ln,,Denton,TX,76299,FAKEBK-1876-96975056,30,2024-04-03,E018,Active
+V0087,Cross Timbers Janitorial Inc,4053 Sotol Springs Street,,Irving,TX,75019,FAKEBK-3422-52184890,30,2023-06-09,E016,Active
+V0088,Big Thicket Machine Works Inc,180 Agarita Lane,Ste 245,Denton,TX,76250,FAKEBK-8829-74097005,45,2023-06-14,E016,Active
+V0089,San Saba Machine Works Inc,5055 Mustang Creek Boulevard,Ste 244,Richardson,TX,75096,FAKEBK-2762-88719074,45,2019-10-29,E016,Active
+V0090,Wichita Packaging Inc,7284 Coyote Run Avenue,,Fort Worth,TX,76178,FAKEBK-7291-30500491,30,2015-02-20,E018,Active
+V0091,Sabine Abrasives Co,5239 Coyote Run Lane,Ste 324,Dallas,TX,75298,FAKEBK-4843-47256652,45,2018-04-02,E016,Active
+V0092,Wichita Fastener Co Corp,4467 Sotol Springs Boulevard,,Arlington,TX,76063,FAKEBK-9275-10530379,30,2023-08-13,E016,Active
+V0093,Llano Abrasives Inc,7510 Sweetgum Trace Street,Bldg B,Irving,TX,75017,FAKEBK-7635-36236214,30,2023-09-18,E018,Active
+V0094,Sabine Hydraulics LLC,5704 Bois d'Arc Ave,Ste 882,Arlington,TX,76039,FAKEBK-6765-75689976,30,2015-07-24,E017,Active
+V0095,Big Thicket Logistics Corp,5733 Live Oak Crossing Rd,,Fort Worth,TX,76123,FAKEBK-5280-78085248,15,2020-10-20,E016,Active
+V0096,Neches Facility Services LP,5968 Coyote Run Road,Ste 328,Denton,TX,76276,FAKEBK-1618-98513055,45,2019-12-25,E017,Active
+V0097,Navasota Packaging Inc,4340 Coyote Run Ln,,Irving,TX,75010,FAKEBK-8736-48638685,30,2018-06-28,E016,Active
+V0098,Caddo Creek Electrical Services LLC,947 Pecan Hollow Dr,Ste 688,Richardson,TX,75001,FAKEBK-4102-11810667,30,2023-04-11,E018,Active
+V0099,Pedernales Bearings Inc,9690 Caliche Drive,Bldg C,Irving,TX,75068,FAKEBK-9365-44419345,30,2022-06-24,E016,Active
+V0100,Brazos Pneumatics LLC,5968 Sweetgum Trace Drive,Ste 612,Richardson,TX,75028,FAKEBK-7101-73164226,45,2021-01-12,E016,Active
+V0101,Pecos Pneumatics LP,2168 Bois d'Arc Drive,Bldg C,Plano,TX,75097,FAKEBK-2994-91368344,30,2018-05-09,E018,Active
+V0102,Llano Coatings Inc,5484 Bois d'Arc Street,Ste 612,Plano,TX,75028,FAKEBK-5676-66498760,45,2017-09-20,E017,Active
+V0103,Pedernales Abrasives LLC,6575 Sweetgum Trace Ln,,Irving,TX,75059,FAKEBK-1086-79679509,45,2022-01-15,E017,Active
+V0104,Brazos Packaging LLC,6316 Wichita Plain Lane,Ste 509,Garland,TX,75007,FAKEBK-5567-55578164,45,2020-11-11,E017,Active
+V0105,Caddo Creek Tool & Die LP,5318 Indigo Flats Avenue,Bldg C,Dallas,TX,75211,FAKEBK-3538-20323754,15,2017-01-13,E016,Active
+V0106,Neches Bearings Corp,8969 Red Mesa Rd,,Richardson,TX,75093,FAKEBK-5002-25895743,45,2015-03-06,E016,Active
+V0107,Concho Safety Products LLC,8980 Caliche Drive,,Arlington,TX,76009,FAKEBK-4801-20109506,30,2022-02-11,E018,Active
+V0108,Lampasas Logistics LLC,7501 Cedar Draw Boulevard,Ste 681,Richardson,TX,75070,FAKEBK-6161-18497947,45,2018-05-08,E018,Active
+V0109,Leon Tool & Die Corp,9457 Red Mesa Street,Ste 371,Garland,TX,75081,FAKEBK-8273-23241310,15,2023-07-14,E018,Active
+V0110,Palo Duro Safety Products Co,3761 Mustang Creek Rd,,Richardson,TX,75051,FAKEBK-8276-69352651,30,2018-06-20,E016,Active
+V0111,Frio Valley Consulting LLC,7173 Red Mesa Street,Ste 569,Denton,TX,76270,FAKEBK-2667-34614162,45,2024-05-12,E018,Active
+V0112,Pecos Ridge Supply Co,2932 MESQUITE BEND BOULEVARD.,,Fort Worth,TX,76114,FAKEBK-5513-95782171,45,2024-05-17,E018,Active
+V0113,Concho Business Services Inc,9666 Bois d'Arc Road,Ste 344,Irving,TX,75090,FAKEBK-7406-63659839,15,2024-11-19,E017,Active
+V0114,Gulf Coast Fastener Co LP,2650 Cedar Draw Lane,Ste 352,Fort Worth,TX,76102,FAKEBK-6974-76013205,30,2025-06-25,E016,Active
+V0115,Palo Duro Janitorial Co,6907 Prairie Lark Lane,Bldg A,Arlington,TX,76036,FAKEBK-5364-32362335,30,2025-04-10,E016,Active

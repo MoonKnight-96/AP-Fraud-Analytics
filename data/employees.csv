@@ -1,0 +1,61 @@
+employee_id,full_name,department,job_title,approval_tier,approval_limit,address_line1,address_line2,city,state,zip,bank_account,hire_date
+E001,Kendall Halvorsen,Finance,VP Finance,VP Finance,250000.0,9238 Cedar Draw Boulevard,,Denton,TX,76223,FAKEBK-7154-86465021,2017-03-15
+E002,Casey Zelinski,Finance,Controller,Director,50000.0,1177 Limestone Gap Ln,,Plano,TX,75006,FAKEBK-7152-23334298,2021-03-24
+E003,Remy Gallardo,Operations,Director of Operations,Director,50000.0,906 Wichita Plain Dr,,Plano,TX,75025,FAKEBK-4734-95724846,2020-12-01
+E004,Rowan Gallardo,Quality,Senior Manager,Senior Manager,10000.0,5907 Mustang Creek Dr,,Plano,TX,75070,FAKEBK-4988-91310153,2012-09-22
+E005,Sawyer Zelinski,Production,Senior Manager,Senior Manager,10000.0,2330 Indigo Flats Avenue,,Plano,TX,75076,FAKEBK-8254-87490478,2015-12-13
+E006,Lennox Brightwater,Sales,Senior Manager,Senior Manager,10000.0,8740 Bois d'Arc Road,,Denton,TX,76252,FAKEBK-1466-54461448,2017-06-27
+E007,Peyton Ishikawa,Sales,Senior Manager,Senior Manager,10000.0,3817 Indigo Flats Road,,Arlington,TX,76021,FAKEBK-5821-58458093,2013-09-10
+E008,Shiloh Dunmore,Logistics,Manager,Manager,2500.0,2504 Agarita Rd,,Arlington,TX,76073,FAKEBK-1005-57116121,2024-04-15
+E009,Wren Mbeki,HR,Manager,Manager,2500.0,8932 Indigo Flats Road,,Irving,TX,75065,FAKEBK-9422-43064471,2018-11-19
+E010,Jordan Gallardo,HR,Manager,Manager,2500.0,501 Mustang Creek Rd,,Richardson,TX,75088,FAKEBK-4354-38643456,2015-03-20
+E011,Hayden Northcott,Quality,Manager,Manager,2500.0,9484 Live Oak Crossing Ave,,Dallas,TX,75213,FAKEBK-3331-33130022,2017-05-08
+E012,Reese Delacroix,Sales,Manager,Manager,2500.0,4349 Live Oak Crossing Boulevard,,Fort Worth,TX,76195,FAKEBK-4755-91179209,2022-02-09
+E013,Finley Kowalczyk,Procurement,Manager,Manager,2500.0,1369 Mustang Creek St,,Garland,TX,75086,FAKEBK-1163-57379714,2023-08-01
+E014,Riley Ellwood,Sales,Manager,Manager,2500.0,6151 Mustang Creek Ln,,Fort Worth,TX,76134,FAKEBK-6039-78076214,2022-03-06
+E015,Parker Castellano,HR,Manager,Manager,2500.0,7093 Wichita Plain Rd,,Richardson,TX,75043,FAKEBK-3550-44549607,2014-07-19
+E016,Shiloh Fenwick,Finance,AP Specialist,,0.0,5574 Caliche Blvd,,Irving,TX,75064,FAKEBK-2667-34614162,2017-11-20
+E017,Casey Ashdown,Finance,AP Specialist,,0.0,5843 Wichita Plain Drive,,Dallas,TX,75275,FAKEBK-5870-40261903,2017-11-14
+E018,Dakota Rasmussen,Finance,AP Specialist,,0.0,4508 Red Mesa Boulevard,,Dallas,TX,75284,FAKEBK-5651-85397687,2017-12-18
+E019,Linden Underhill,Procurement,Buyer,,0.0,5308 Red Mesa Ave,,Denton,TX,76281,FAKEBK-6858-13145036,2023-12-02
+E020,Linden Whitcombe,Procurement,Buyer,,0.0,9666 Bois d'Arc Rd,,Irving,TX,75090,FAKEBK-7406-63659839,2019-11-05
+E021,Sage Castellano,Procurement,Buyer,,0.0,6943 Bluebonnet Ridge Drive,,Arlington,TX,76012,FAKEBK-9054-82965319,2020-04-18
+E022,Jules Birchfield,Production,Coordinator,,0.0,1973 Juniper Bluff Blvd,,Fort Worth,TX,76198,FAKEBK-9926-71686084,2018-11-22
+E023,Tatum Thackeray,Production,Coordinator,,0.0,4320 Agarita Drive,,Denton,TX,76201,FAKEBK-5869-97169910,2017-09-24
+E024,Quinn Crowhurst,Operations,Analyst,,0.0,209 Sotol Springs Avenue,,Richardson,TX,75005,FAKEBK-9952-54414440,2019-12-14
+E025,Arden Pemberton,Procurement,Technician,,0.0,2608 Wichita Plain Street,,Arlington,TX,76004,FAKEBK-8696-34798467,2016-07-07
+E026,Harper Birchfield,Maintenance,Analyst,,0.0,6899 Agarita Street,,Plano,TX,75088,FAKEBK-4909-17706606,2021-05-24
+E027,Linden Birchfield,Logistics,Technician,,0.0,2200 Ross Ave,Apt 1104,Dallas,TX,75201,FAKEBK-6275-75778714,2018-07-17
+E028,Reese Dunmore,IT,Analyst,,0.0,939 Sotol Springs St,,Dallas,TX,75227,FAKEBK-5385-48635419,2012-05-05
+E029,Marlowe Zelinski,Procurement,Analyst,,0.0,2381 Pecan Hollow St,,Garland,TX,75020,FAKEBK-2571-83542151,2013-02-26
+E030,Parker Sandoval,Maintenance,Technician,,0.0,1931 Cedar Draw Avenue,,Garland,TX,75082,FAKEBK-9131-43052429,2015-09-30
+E031,Parker Ashdown,Sales,Technician,,0.0,3691 Sotol Springs Rd,,Garland,TX,75040,FAKEBK-8672-59358451,2021-10-06
+E032,Jordan Birchfield,Operations,Technician,,0.0,2305 Mesquite Bend Boulevard,,Garland,TX,75097,FAKEBK-5954-97715619,2015-02-05
+E033,Shiloh Castellano,HR,Technician,,0.0,7897 Mustang Creek Lane,,Denton,TX,76279,FAKEBK-6265-70497591,2014-11-16
+E034,Hayden Halvorsen,Production,Coordinator,,0.0,2932 Mesquite Bend Blvd,,Fort Worth,TX,76114,FAKEBK-5273-20673908,2018-12-24
+E035,Hayden Gallardo,Finance,Coordinator,,0.0,2333 Pecan Hollow Ln,,Plano,TX,75093,FAKEBK-6544-97734795,2014-12-26
+E036,Tatum Castellano,Logistics,Coordinator,,0.0,5564 Indigo Flats Ave,,Garland,TX,75080,FAKEBK-8575-34953851,2013-02-25
+E037,Quinn Yarbrough,Logistics,Coordinator,,0.0,1750 Live Oak Crossing Boulevard,,Garland,TX,75041,FAKEBK-3968-63232872,2022-11-15
+E038,Jordan Dunmore,Production,Coordinator,,0.0,3179 Prairie Lark St,,Dallas,TX,75256,FAKEBK-6111-29204819,2014-08-14
+E039,Morgan Ashdown,Production,Engineer,,0.0,8218 Sycamore Fork Lane,,Denton,TX,76265,FAKEBK-5826-31469780,2020-05-03
+E040,Jules Jessup,Finance,Analyst,,0.0,9884 Mustang Creek Rd,,Plano,TX,75046,FAKEBK-8193-69068387,2018-06-07
+E041,Quinn Ishikawa,Logistics,Technician,,0.0,2721 Bois d'Arc St,,Garland,TX,75087,FAKEBK-5431-44488392,2012-11-18
+E042,Emerson Crowhurst,Maintenance,Coordinator,,0.0,6897 Live Oak Crossing Drive,,Arlington,TX,76013,FAKEBK-6797-70004281,2014-06-16
+E043,Finley Valdivia,Quality,Technician,,0.0,8018 Horned Lark Lane,,Plano,TX,75017,FAKEBK-9503-89136575,2014-07-18
+E044,Peyton Oyelaran,Finance,Engineer,,0.0,9262 Sycamore Fork Ave,,Irving,TX,75047,FAKEBK-6718-11118111,2023-07-25
+E045,Lennox Kowalczyk,IT,Analyst,,0.0,6906 Sycamore Fork Street,,Dallas,TX,75251,FAKEBK-8140-91394988,2021-11-14
+E046,Avery Okafor,Quality,Technician,,0.0,813 Indigo Flats Avenue,,Garland,TX,75067,FAKEBK-1641-24736372,2017-02-28
+E047,Wren Ashdown,Production,Coordinator,,0.0,5529 Coyote Run Lane,,Dallas,TX,75245,FAKEBK-3220-64146789,2017-08-07
+E048,Dakota Yarbrough,Procurement,Engineer,,0.0,4326 Red Mesa Ln,,Denton,TX,76212,FAKEBK-7114-87834802,2023-01-26
+E049,Harper Mbeki,IT,Coordinator,,0.0,9556 Mustang Creek St,,Garland,TX,75049,FAKEBK-7916-73314857,2024-01-14
+E050,Blake Mbeki,Operations,Engineer,,0.0,3155 Bluebonnet Ridge Boulevard,,Denton,TX,76222,FAKEBK-1023-34507513,2012-10-13
+E051,Wren Sandoval,Logistics,Analyst,,0.0,1095 Juniper Bluff Avenue,,Dallas,TX,75223,FAKEBK-9378-36989149,2024-01-25
+E052,Ellis Jessup,Finance,Coordinator,,0.0,7820 Sotol Springs Road,,Arlington,TX,76068,FAKEBK-6618-89652973,2018-09-24
+E053,Sage Valdivia,Procurement,Engineer,,0.0,3051 Sweetgum Trace Avenue,,Garland,TX,75064,FAKEBK-8598-93455182,2013-09-13
+E054,Remy Sandoval,Sales,Analyst,,0.0,7877 Horned Lark St,,Irving,TX,75046,FAKEBK-4761-96854127,2021-06-04
+E055,Casey Okafor,HR,Technician,,0.0,9287 Cedar Draw Blvd,,Irving,TX,75066,FAKEBK-6202-11293184,2014-09-17
+E056,Quinn Northcott,Operations,Technician,,0.0,1876 Sycamore Fork St,,Richardson,TX,75057,FAKEBK-1800-74715257,2017-06-24
+E057,Reese Ashdown,Logistics,Engineer,,0.0,5838 Juniper Bluff Dr,,Garland,TX,75047,FAKEBK-4518-11645868,2021-10-07
+E058,Ellis Oyelaran,Production,Coordinator,,0.0,2220 Wichita Plain Boulevard,,Fort Worth,TX,76147,FAKEBK-7098-26408881,2017-10-01
+E059,Quinn Rasmussen,Procurement,Engineer,,0.0,4519 Sweetgum Trace Street,,Dallas,TX,75213,FAKEBK-7574-99067874,2019-08-29
+E060,Tatum Pemberton,Procurement,Engineer,,0.0,2851 Indigo Flats Blvd,,Richardson,TX,75003,FAKEBK-8682-84131128,2024-02-19

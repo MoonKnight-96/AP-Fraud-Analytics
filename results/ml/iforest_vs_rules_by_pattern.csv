@@ -1,0 +1,8 @@
+pattern,planted_invoices,caught_in_iforest_top300,iforest_recall_top300,caught_by_sql_rules
+benford_vendor,95,77,0.811,95
+duplicate_invoice,20,0,0.0,20
+paid_before_vendor_created,7,7,1.0,7
+round_dollar,35,35,1.0,35
+split_under_limit,32,29,0.906,32
+vendor_employee_match,37,5,0.135,37
+weekend_holiday,28,26,0.929,28

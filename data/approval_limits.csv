@@ -1,0 +1,5 @@
+approval_tier,limit_amount
+Manager,2500.0
+Senior Manager,10000.0
+Director,50000.0
+VP Finance,250000.0

@@ -1,0 +1,292 @@
+test,reason,invoice_id,vendor_id,vendor_name,invoice_date,amount,approver_id,payment_id,payment_date,posted_by
+Duplicate invoice,"same vendor, amount and near-identical number",102323,V0096,Neches Facility Services LP,2025-05-08,8077.52,E006,P002494,2025-06-24,E018
+Duplicate invoice,"same vendor, amount and near-identical number",103896,V0011,Big Thicket Freight Corp,2025-08-10,4489.25,E006,P003657,2025-08-26,E016
+Duplicate invoice,"same vendor, amount and near-identical number",102327,V0110,Palo Duro Safety Products Co,2025-05-09,4212.0,E004,P002320,2025-06-10,E018
+Duplicate invoice,"same vendor, amount and near-identical number",102805,V0090,Wichita Packaging Inc,2025-06-05,2419.67,E014,P002814,2025-07-08,E017
+Duplicate invoice,"same vendor, amount and near-identical number",101724,V0103,Pedernales Abrasives LLC,2025-04-04,2080.5,E015,P001918,2025-05-20,E016
+Duplicate invoice,"same vendor, amount and near-identical number",101522,V0084,Red Oak Safety Products Co,2025-03-25,1901.41,E013,P001508,2025-04-24,E018
+Duplicate invoice,"same vendor, amount and near-identical number",100574,V0012,Wichita Fastener Co LLC,2025-01-31,1272.54,E011,P000560,2025-03-04,E017
+Duplicate invoice,"same vendor, amount and near-identical number",101368,V0069,Piney Woods Office Supply LLC,2025-03-17,1190.21,E009,P001374,2025-04-17,E017
+Duplicate invoice,"same vendor, amount and near-identical number",105027,V0025,Pecos Office Supply LP,2025-10-10,1138.4,E014,P004765,2025-10-28,E016
+Duplicate invoice,"same vendor, amount and near-identical number",104515,V0096,Neches Facility Services LP,2025-09-12,987.41,E012,P004714,2025-10-28,E018
+Duplicate invoice,"same vendor, amount and near-identical number",103189,V0043,Gulf Coast Fastener Co LLC,2025-06-27,982.0,E012,P003174,2025-07-29,E017
+Duplicate invoice,"same vendor, amount and near-identical number",103297,V0094,Sabine Hydraulics LLC,2025-07-03,964.25,E008,P003283,2025-08-05,E016
+Duplicate invoice,"same vendor, amount and near-identical number",103891,V0101,Pecos Pneumatics LP,2025-08-08,746.95,E008,P003877,2025-09-09,E017
+Duplicate invoice,"same vendor, amount and near-identical number",104034,V0038,Pedernales Machine Works Corp,2025-08-16,731.03,E011,P003779,2025-09-02,E017
+Duplicate invoice,"same vendor, amount and near-identical number",100831,V0011,Big Thicket Freight Corp,2025-02-16,553.98,E010,P000581,2025-03-04,E016
+Duplicate invoice,"same vendor, amount and near-identical number",100326,V0094,Sabine Hydraulics LLC,2025-01-17,524.65,E011,P000308,2025-02-18,E016
+Duplicate invoice,"same vendor, amount and near-identical number",103556,V0066,San Saba Freight Inc,2025-07-21,417.88,E013,P003569,2025-08-21,E018
+Duplicate invoice,"same vendor, amount and near-identical number",102600,V0005,Caddo Creek Bearings Co,2025-05-23,257.26,E009,P002797,2025-07-08,E017
+Duplicate invoice,"same vendor, amount and near-identical number",103638,V0069,Piney Woods Office Supply LLC,2025-07-25,251.43,E013,P003637,2025-08-26,E017
+Duplicate invoice,"same vendor, amount and near-identical number",102204,V0085,Palo Duro Bearings Corp,2025-05-01,229.0,E009,P002197,2025-06-03,E018
+Round dollar,"exact $1,000 multiple, not a recurring contract",100363,V0100,Brazos Pneumatics LLC,2025-01-21,15000.0,E003,P000627,2025-03-11,E018
+Round dollar,"exact $1,000 multiple, not a recurring contract",104283,V0064,Navasota Facility Services LLC,2025-08-29,15000.0,E002,P004024,2025-09-16,E017
+Round dollar,"exact $1,000 multiple, not a recurring contract",105169,V0035,Red Oak Packaging LP,2025-10-20,15000.0,E003,P005407,2025-12-04,E016
+Round dollar,"exact $1,000 multiple, not a recurring contract",100248,V0028,Hill Country Safety Products Corp,2025-01-14,12000.0,E002,P000240,2025-02-13,E016
+Round dollar,"exact $1,000 multiple, not a recurring contract",104367,V0090,Wichita Packaging Inc,2025-09-04,12000.0,E003,P004375,2025-10-07,E017
+Round dollar,"exact $1,000 multiple, not a recurring contract",104359,V0032,Frio Industrial Supply Co,2025-09-04,12000.0,E002,P004578,2025-10-21,E016
+Round dollar,"exact $1,000 multiple, not a recurring contract",105208,V0052,Piney Woods Welding Supply LP,2025-10-22,12000.0,E002,P005469,2025-12-09,E018
+Round dollar,"exact $1,000 multiple, not a recurring contract",100860,V0076,Brazos Welding Supply Inc,2025-02-19,10000.0,E007,P000615,2025-03-06,E018
+Round dollar,"exact $1,000 multiple, not a recurring contract",103440,V0100,Brazos Pneumatics LLC,2025-07-15,10000.0,E004,P003712,2025-09-02,E017
+Round dollar,"exact $1,000 multiple, not a recurring contract",105121,V0032,Frio Industrial Supply Co,2025-10-17,10000.0,E005,P005291,2025-12-02,E016
+Round dollar,"exact $1,000 multiple, not a recurring contract",101960,V0089,San Saba Machine Works Inc,2025-04-18,9000.0,E006,P002165,2025-06-03,E018
+Round dollar,"exact $1,000 multiple, not a recurring contract",102932,V0062,San Saba Abrasives Inc,2025-06-12,9000.0,E006,P002692,2025-07-01,E017
+Round dollar,"exact $1,000 multiple, not a recurring contract",103747,V0070,Caddo Creek Tool & Die Corp,2025-07-31,9000.0,E006,P003964,2025-09-16,E016
+Round dollar,"exact $1,000 multiple, not a recurring contract",102390,V0043,Gulf Coast Fastener Co LLC,2025-05-13,8000.0,E005,P002376,2025-06-12,E017
+Round dollar,"exact $1,000 multiple, not a recurring contract",102785,V0036,Piney Woods Abrasives LLC,2025-06-04,8000.0,E007,P002571,2025-06-24,E018
+Round dollar,"exact $1,000 multiple, not a recurring contract",104468,V0048,Cross Timbers Fastener Co LP,2025-09-10,8000.0,E007,P004212,2025-09-25,E017
+Round dollar,"exact $1,000 multiple, not a recurring contract",103310,V0080,Sabine Facility Services LP,2025-07-07,7000.0,E007,P003305,2025-08-07,E017
+Round dollar,"exact $1,000 multiple, not a recurring contract",103532,V0099,Pedernales Bearings Inc,2025-07-18,7000.0,E004,P003534,2025-08-19,E018
+Round dollar,"exact $1,000 multiple, not a recurring contract",102356,V0077,Frio Freight LP,2025-05-12,6000.0,E005,P002356,2025-06-12,E016
+Round dollar,"exact $1,000 multiple, not a recurring contract",100178,V0052,Piney Woods Welding Supply LP,2025-01-10,5000.0,E006,P000393,2025-02-25,E017
+Round dollar,"exact $1,000 multiple, not a recurring contract",101093,V0079,Red Oak Logistics Corp,2025-03-03,5000.0,E006,P001098,2025-04-03,E018
+Round dollar,"exact $1,000 multiple, not a recurring contract",101531,V0065,Big Thicket Bearings Corp,2025-03-25,5000.0,E005,P001513,2025-04-24,E016
+Round dollar,"exact $1,000 multiple, not a recurring contract",103718,V0040,Nueces Logistics Co,2025-07-30,5000.0,E006,P003461,2025-08-14,E018
+Round dollar,"exact $1,000 multiple, not a recurring contract",103589,V0065,Big Thicket Bearings Corp,2025-07-23,5000.0,E005,P003609,2025-08-26,E016
+Round dollar,"exact $1,000 multiple, not a recurring contract",105564,V0046,Guadalupe Safety Products Inc,2025-11-10,5000.0,E006,P005722,2025-12-30,E016
+Round dollar,"exact $1,000 multiple, not a recurring contract",103578,V0044,Guadalupe Hydraulics LLC,2025-07-22,4000.0,E007,P003324,2025-08-07,E016
+Round dollar,"exact $1,000 multiple, not a recurring contract",104124,V0051,Leon Pneumatics Inc,2025-08-21,4000.0,E006,P004334,2025-10-07,E018
+Round dollar,"exact $1,000 multiple, not a recurring contract",105603,V0030,Pecos Logistics LP,2025-11-12,4000.0,E004,P005380,2025-12-02,E016
+Round dollar,"exact $1,000 multiple, not a recurring contract",100102,V0045,Big Thicket Janitorial Inc,2025-01-07,3000.0,E006,P000138,2025-02-06,E018
+Round dollar,"exact $1,000 multiple, not a recurring contract",100880,V0043,Gulf Coast Fastener Co LLC,2025-02-19,3000.0,E004,P000908,2025-03-25,E016
+Round dollar,"exact $1,000 multiple, not a recurring contract",101811,V0110,Palo Duro Safety Products Co,2025-04-10,3000.0,E005,P001814,2025-05-13,E016
+Round dollar,"exact $1,000 multiple, not a recurring contract",102881,V0041,Brazos Welding Supply LP,2025-06-10,3000.0,E005,P002864,2025-07-10,E016
+Round dollar,"exact $1,000 multiple, not a recurring contract",105050,V0098,Caddo Creek Electrical Services LLC,2025-10-14,2000.0,E009,P005024,2025-11-13,E016
+Round dollar,"exact $1,000 multiple, not a recurring contract",104848,V0089,San Saba Machine Works Inc,2025-10-01,1000.0,E014,P005069,2025-11-18,E017
+Round dollar,"exact $1,000 multiple, not a recurring contract",105290,V0077,Frio Freight LP,2025-10-27,1000.0,E008,P005306,2025-12-02,E016
+Weekend/holiday,posted on a non-business day,100463,V0088,Big Thicket Machine Works Inc,2025-01-26,4128.17,E006,P000064,2025-02-02,E017
+Weekend/holiday,posted on a non-business day,100613,V0097,Navasota Packaging Inc,2025-02-04,312.02,E013,P000159,2025-02-08,E017
+Weekend/holiday,posted on a non-business day,100731,V0094,Sabine Hydraulics LLC,2025-02-11,75.76,E011,P000257,2025-02-15,E017
+Weekend/holiday,posted on a non-business day,101064,V0099,Pedernales Bearings Inc,2025-02-28,96.36,E015,P000623,2025-03-08,E017
+Weekend/holiday,posted on a non-business day,101349,V0037,Piney Woods Tool & Die LP,2025-03-14,34018.34,E003,P000746,2025-03-15,E018
+Weekend/holiday,posted on a non-business day,101569,V0101,Pecos Pneumatics LP,2025-03-26,3842.97,E005,P001143,2025-04-05,E017
+Weekend/holiday,posted on a non-business day,101616,V0108,Lampasas Logistics LLC,2025-03-30,642.88,E012,P001144,2025-04-05,E017
+Weekend/holiday,posted on a non-business day,101996,V0027,Trinity Bend Facility Services Corp,2025-04-21,117.61,E013,P001540,2025-04-26,E017
+Weekend/holiday,posted on a non-business day,102085,V0011,Big Thicket Freight Corp,2025-04-25,65.03,E013,P001654,2025-05-03,E017
+Weekend/holiday,posted on a non-business day,102444,V0056,Palo Duro Packaging LLC,2025-05-16,210.8,E014,P002026,2025-05-26,E017
+Weekend/holiday,posted on a non-business day,102659,V0092,Wichita Fastener Co Corp,2025-05-29,4772.44,E004,P002266,2025-06-07,E017
+Weekend/holiday,posted on a non-business day,102804,V0019,Hill Country Industrial Supply Corp,2025-06-05,2492.05,E012,P002395,2025-06-14,E017
+Weekend/holiday,posted on a non-business day,102973,V0104,Brazos Packaging LLC,2025-06-15,2017.51,E011,P002470,2025-06-19,E017
+Weekend/holiday,posted on a non-business day,102911,V0075,Blackland Electrical Services LP,2025-06-11,3640.77,E005,P002471,2025-06-21,E017
+Weekend/holiday,posted on a non-business day,103103,V0028,Hill Country Safety Products Corp,2025-06-24,2688.34,E007,P002635,2025-06-29,E017
+Weekend/holiday,posted on a non-business day,103590,V0015,Frio Hydraulics Corp,2025-07-23,2655.38,E007,P003252,2025-08-02,E017
+Weekend/holiday,posted on a non-business day,103680,V0073,Llano Tool & Die LP,2025-07-29,298.0,E012,P003253,2025-08-02,E017
+Weekend/holiday,posted on a non-business day,103881,V0032,Frio Industrial Supply Co,2025-08-08,2261.63,E010,P003331,2025-08-09,E018
+Weekend/holiday,posted on a non-business day,103895,V0069,Piney Woods Office Supply LLC,2025-08-09,1196.62,E011,P003467,2025-08-17,E017
+Weekend/holiday,posted on a non-business day,104484,V0041,Brazos Welding Supply LP,2025-09-11,33.44,E012,P003948,2025-09-14,E017
+Weekend/holiday,posted on a non-business day,104525,V0023,Hill Country Bearings LLC,2025-09-13,1784.21,E015,P004082,2025-09-20,E017
+Weekend/holiday,posted on a non-business day,104983,V0035,Red Oak Packaging LP,2025-10-08,1777.21,E009,P004451,2025-10-12,E017
+Weekend/holiday,posted on a non-business day,105072,V0046,Guadalupe Safety Products Inc,2025-10-15,3345.6,E004,P004566,2025-10-18,E017
+Weekend/holiday,posted on a non-business day,105543,V0101,Pecos Pneumatics LP,2025-11-07,6724.19,E007,P004947,2025-11-09,E017
+Weekend/holiday,posted on a non-business day,105773,V0046,Guadalupe Safety Products Inc,2025-11-23,1510.73,E013,P005270,2025-11-30,E017
+Weekend/holiday,posted on a non-business day,105776,V0015,Frio Hydraulics Corp,2025-12-03,12763.76,E002,P005567,2025-12-13,E017
+Weekend/holiday,posted on a non-business day,105777,V0079,Red Oak Logistics Corp,2025-12-19,57.19,E010,P005713,2025-12-25,E017
+Weekend/holiday,posted on a non-business day,105780,V0020,Piney Woods Machine Works Inc,2025-12-23,124.0,E009,P005714,2025-12-25,E017
+Weekend/holiday,posted on a non-business day,105778,V0026,Neches Safety Products Corp,2025-12-22,13142.36,E003,P005715,2025-12-27,E017
+Weekend/holiday,posted on a non-business day,105779,V0077,Frio Freight LP,2025-12-23,1466.0,E010,P005716,2025-12-27,E017
+Weekend/holiday,posted on a non-business day,105781,V0056,Palo Duro Packaging LLC,2025-12-26,1537.21,E008,P005717,2025-12-27,E017
+Paid before setup,payment dated before vendor creation,101894,V0114,Gulf Coast Fastener Co LP,2025-04-16,5153.0,E005,P001541,2025-04-28,E018
+Paid before setup,payment dated before vendor creation,102126,V0114,Gulf Coast Fastener Co LP,2025-04-29,17816.0,E002,P001653,2025-05-02,E017
+Paid before setup,payment dated before vendor creation,102309,V0114,Gulf Coast Fastener Co LP,2025-05-08,416.0,E008,P001887,2025-05-19,E017
+Paid before setup,payment dated before vendor creation,100966,V0115,Palo Duro Janitorial Co,2025-02-25,1485.66,E011,P000622,2025-03-07,E017
+Paid before setup,payment dated before vendor creation,102604,V0114,Gulf Coast Fastener Co LP,2025-05-25,632.0,E010,P002227,2025-06-04,E016
+Paid before setup,payment dated before vendor creation,101185,V0115,Palo Duro Janitorial Co,2025-03-06,379.94,E013,P000879,2025-03-21,E017
+Paid before setup,payment dated before vendor creation,101587,V0115,Palo Duro Janitorial Co,2025-03-27,831.99,E015,P001087,2025-04-01,E018
+Split under limit,clustered just under approver limit,102673,V0003,Medina Machine Works LP,2025-05-29,9808.94,E004,P002676,2025-07-01,E017
+Split under limit,clustered just under approver limit,102766,V0003,Medina Machine Works LP,2025-06-03,9315.46,E004,P002749,2025-07-03,E016
+Split under limit,clustered just under approver limit,101231,V0003,Medina Machine Works LP,2025-03-10,9420.85,E005,P001235,2025-04-10,E017
+Split under limit,clustered just under approver limit,101337,V0003,Medina Machine Works LP,2025-03-13,9561.75,E005,P001340,2025-04-15,E017
+Split under limit,clustered just under approver limit,101260,V0031,Concho Facility Services Inc,2025-03-11,9874.98,E006,P000985,2025-03-27,E018
+Split under limit,clustered just under approver limit,101288,V0031,Concho Facility Services Inc,2025-03-12,9427.75,E006,P000993,2025-03-27,E016
+Split under limit,clustered just under approver limit,104309,V0031,Concho Facility Services Inc,2025-09-02,9450.26,E006,P004071,2025-09-18,E017
+Split under limit,clustered just under approver limit,104310,V0031,Concho Facility Services Inc,2025-09-02,9872.02,E006,P004072,2025-09-18,E016
+Split under limit,clustered just under approver limit,104312,V0031,Concho Facility Services Inc,2025-09-02,9063.16,E006,P004074,2025-09-18,E018
+Split under limit,clustered just under approver limit,104786,V0031,Concho Facility Services Inc,2025-09-29,9860.49,E006,P004525,2025-10-14,E018
+Split under limit,clustered just under approver limit,104812,V0031,Concho Facility Services Inc,2025-09-30,9612.72,E006,P004555,2025-10-16,E016
+Split under limit,clustered just under approver limit,104821,V0031,Concho Facility Services Inc,2025-09-30,9639.33,E006,P004556,2025-10-16,E016
+Split under limit,clustered just under approver limit,104844,V0031,Concho Facility Services Inc,2025-10-01,9514.05,E006,P004564,2025-10-16,E016
+Split under limit,clustered just under approver limit,105020,V0031,Concho Facility Services Inc,2025-10-10,9788.81,E006,P004764,2025-10-28,E018
+Split under limit,clustered just under approver limit,105031,V0031,Concho Facility Services Inc,2025-10-10,9882.94,E006,P004766,2025-10-28,E018
+Split under limit,clustered just under approver limit,100665,V0042,San Saba Hydraulics Inc,2025-02-06,9659.12,E006,P000887,2025-03-25,E018
+Split under limit,clustered just under approver limit,100670,V0042,San Saba Hydraulics Inc,2025-02-06,9909.98,E006,P000889,2025-03-25,E017
+Split under limit,clustered just under approver limit,100705,V0042,San Saba Hydraulics Inc,2025-02-07,9341.26,E006,P000895,2025-03-25,E017
+Split under limit,clustered just under approver limit,100718,V0042,San Saba Hydraulics Inc,2025-02-10,9513.98,E006,P000953,2025-03-27,E018
+Split under limit,clustered just under approver limit,101084,V0042,San Saba Hydraulics Inc,2025-03-03,9523.03,E006,P001366,2025-04-17,E016
+Split under limit,clustered just under approver limit,101096,V0042,San Saba Hydraulics Inc,2025-03-03,9570.61,E006,P001367,2025-04-17,E018
+Split under limit,clustered just under approver limit,101117,V0042,San Saba Hydraulics Inc,2025-03-04,9612.06,E006,P001406,2025-04-22,E018
+Split under limit,clustered just under approver limit,103425,V0056,Palo Duro Packaging LLC,2025-07-14,9894.97,E006,P003436,2025-08-14,E018
+Split under limit,clustered just under approver limit,103480,V0056,Palo Duro Packaging LLC,2025-07-17,9657.46,E006,P003501,2025-08-19,E018
+Split under limit,clustered just under approver limit,103526,V0056,Palo Duro Packaging LLC,2025-07-18,9632.56,E006,P003530,2025-08-19,E016
+Split under limit,clustered just under approver limit,103539,V0056,Palo Duro Packaging LLC,2025-07-21,9333.69,E006,P003557,2025-08-21,E018
+Split under limit,clustered just under approver limit,100106,V0003,Medina Machine Works LP,2025-01-07,9197.38,E007,P000141,2025-02-06,E016
+Split under limit,clustered just under approver limit,100119,V0003,Medina Machine Works LP,2025-01-08,9771.51,E007,P000162,2025-02-11,E016
+Split under limit,clustered just under approver limit,100367,V0031,Concho Facility Services Inc,2025-01-21,2271.16,E012,P000147,2025-02-06,E018
+Split under limit,clustered just under approver limit,100464,V0031,Concho Facility Services Inc,2025-01-27,2454.89,E012,P000214,2025-02-11,E018
+Split under limit,clustered just under approver limit,103295,V0031,Concho Facility Services Inc,2025-07-03,2482.75,E012,P003063,2025-07-22,E018
+Split under limit,clustered just under approver limit,103298,V0031,Concho Facility Services Inc,2025-07-03,2316.99,E012,P003064,2025-07-22,E016
+Split under limit,clustered just under approver limit,103306,V0031,Concho Facility Services Inc,2025-07-07,2338.88,E012,P003067,2025-07-22,E016
+Split under limit,clustered just under approver limit,101939,V0042,San Saba Hydraulics Inc,2025-04-18,2371.3,E012,P002162,2025-06-03,E017
+Split under limit,clustered just under approver limit,101985,V0042,San Saba Hydraulics Inc,2025-04-21,2381.53,E012,P002233,2025-06-05,E016
+Split under limit,clustered just under approver limit,104636,V0042,San Saba Hydraulics Inc,2025-09-19,2471.28,E012,P004844,2025-11-04,E016
+Split under limit,clustered just under approver limit,104680,V0042,San Saba Hydraulics Inc,2025-09-23,2301.86,E012,P004948,2025-11-13,E016
+Split under limit,clustered just under approver limit,104683,V0042,San Saba Hydraulics Inc,2025-09-23,2350.22,E012,P004949,2025-11-13,E017
+Split under limit,clustered just under approver limit,104894,V0069,Piney Woods Office Supply LLC,2025-10-03,2373.41,E012,P004882,2025-11-04,E016
+Split under limit,clustered just under approver limit,104949,V0069,Piney Woods Office Supply LLC,2025-10-07,2392.68,E012,P004933,2025-11-06,E018
+Split under limit,clustered just under approver limit,104690,V0112,Pecos Ridge Supply Co,2025-09-23,2296.19,E015,P004952,2025-11-13,E016
+Split under limit,clustered just under approver limit,104710,V0112,Pecos Ridge Supply Co,2025-09-24,2350.31,E015,P004957,2025-11-13,E016
+Vendor = employee,vendor shares bank or address with an employee,100087,V0018,Bosque Industrial Supply LP,2025-01-07,1035.69,E010,P000367,2025-02-25,E018
+Vendor = employee,vendor shares bank or address with an employee,100338,V0018,Bosque Industrial Supply LP,2025-01-17,9314.43,E005,P000526,2025-03-04,E018
+Vendor = employee,vendor shares bank or address with an employee,100492,V0111,Frio Valley Consulting LLC,2025-01-28,1247.86,E012,P000748,2025-03-18,E018
+Vendor = employee,vendor shares bank or address with an employee,100536,V0018,Bosque Industrial Supply LP,2025-01-29,1121.45,E011,P000763,2025-03-18,E016
+Vendor = employee,vendor shares bank or address with an employee,100597,V0018,Bosque Industrial Supply LP,2025-02-03,11551.04,E003,P000846,2025-03-20,E016
+Vendor = employee,vendor shares bank or address with an employee,100604,V0018,Bosque Industrial Supply LP,2025-02-03,14033.88,E003,P000848,2025-03-20,E017
+Vendor = employee,vendor shares bank or address with an employee,100658,V0111,Frio Valley Consulting LLC,2025-02-05,1821.04,E009,P000886,2025-03-25,E016
+Vendor = employee,vendor shares bank or address with an employee,100767,V0018,Bosque Industrial Supply LP,2025-02-12,579.21,E014,P001010,2025-04-01,E018
+Vendor = employee,vendor shares bank or address with an employee,100799,V0113,Concho Business Services Inc,2025-02-13,2006.27,E015,P000573,2025-03-04,E017
+Vendor = employee,vendor shares bank or address with an employee,100954,V0112,Pecos Ridge Supply Co,2025-02-24,1729.41,E014,P001231,2025-04-10,E017
+Vendor = employee,vendor shares bank or address with an employee,101053,V0112,Pecos Ridge Supply Co,2025-02-28,2053.24,E012,P001297,2025-04-15,E016
+Vendor = employee,vendor shares bank or address with an employee,101103,V0113,Concho Business Services Inc,2025-03-03,1648.42,E015,P000841,2025-03-18,E016
+Vendor = employee,vendor shares bank or address with an employee,101285,V0113,Concho Business Services Inc,2025-03-12,2121.79,E014,P000990,2025-03-27,E016
+Vendor = employee,vendor shares bank or address with an employee,101295,V0113,Concho Business Services Inc,2025-03-12,1587.27,E013,P000995,2025-03-27,E017
+Vendor = employee,vendor shares bank or address with an employee,101417,V0018,Bosque Industrial Supply LP,2025-03-19,1523.83,E009,P001662,2025-05-06,E017
+Vendor = employee,vendor shares bank or address with an employee,101553,V0111,Frio Valley Consulting LLC,2025-03-26,1794.05,E008,P001776,2025-05-13,E017
+Vendor = employee,vendor shares bank or address with an employee,101589,V0111,Frio Valley Consulting LLC,2025-03-27,2354.27,E014,P001783,2025-05-13,E018
+Vendor = employee,vendor shares bank or address with an employee,101683,V0113,Concho Business Services Inc,2025-04-02,2446.6,E011,P001404,2025-04-17,E016
+Vendor = employee,vendor shares bank or address with an employee,101703,V0018,Bosque Industrial Supply LP,2025-04-03,1198.52,E012,P001913,2025-05-20,E018
+Vendor = employee,vendor shares bank or address with an employee,101726,V0112,Pecos Ridge Supply Co,2025-04-04,1433.69,E008,P001919,2025-05-20,E017
+Vendor = employee,vendor shares bank or address with an employee,101768,V0113,Concho Business Services Inc,2025-04-08,1893.84,E011,P001528,2025-04-24,E016
+Vendor = employee,vendor shares bank or address with an employee,101963,V0112,Pecos Ridge Supply Co,2025-04-18,1767.01,E010,P002167,2025-06-03,E017
+Vendor = employee,vendor shares bank or address with an employee,101980,V0113,Concho Business Services Inc,2025-04-21,1271.65,E009,P001723,2025-05-06,E016
+Vendor = employee,vendor shares bank or address with an employee,102001,V0113,Concho Business Services Inc,2025-04-22,1550.49,E011,P001753,2025-05-08,E016
+Vendor = employee,vendor shares bank or address with an employee,102052,V0111,Frio Valley Consulting LLC,2025-04-24,1474.02,E013,P002287,2025-06-10,E016
+Vendor = employee,vendor shares bank or address with an employee,102093,V0113,Concho Business Services Inc,2025-04-25,2215.06,E011,P001836,2025-05-13,E016
+Vendor = employee,vendor shares bank or address with an employee,102267,V0111,Frio Valley Consulting LLC,2025-05-06,2024.74,E010,P002481,2025-06-24,E017
+Vendor = employee,vendor shares bank or address with an employee,102269,V0112,Pecos Ridge Supply Co,2025-05-06,1275.03,E014,P002482,2025-06-24,E018
+Vendor = employee,vendor shares bank or address with an employee,102291,V0018,Bosque Industrial Supply LP,2025-05-07,5469.68,E005,P002485,2025-06-24,E016
+Vendor = employee,vendor shares bank or address with an employee,102322,V0112,Pecos Ridge Supply Co,2025-05-08,941.64,E011,P002493,2025-06-24,E017
+Vendor = employee,vendor shares bank or address with an employee,102467,V0113,Concho Business Services Inc,2025-05-16,1789.06,E012,P002222,2025-06-03,E016
+Vendor = employee,vendor shares bank or address with an employee,102697,V0018,Bosque Industrial Supply LP,2025-05-30,1898.13,E008,P002907,2025-07-15,E017
+Vendor = employee,vendor shares bank or address with an employee,102728,V0018,Bosque Industrial Supply LP,2025-06-02,2996.34,E006,P002969,2025-07-17,E017
+Vendor = employee,vendor shares bank or address with an employee,102827,V0113,Concho Business Services Inc,2025-06-06,1666.77,E011,P002583,2025-06-24,E016
+Vendor = employee,vendor shares bank or address with an employee,102840,V0018,Bosque Industrial Supply LP,2025-06-06,1435.72,E013,P003037,2025-07-22,E018
+Vendor = employee,vendor shares bank or address with an employee,103064,V0111,Frio Valley Consulting LLC,2025-06-20,1610.13,E008,P003265,2025-08-05,E016
+Vendor = employee,vendor shares bank or address with an employee,103120,V0018,Bosque Industrial Supply LP,2025-06-25,2445.5,E015,P003336,2025-08-12,E016
+Vendor = employee,vendor shares bank or address with an employee,103284,V0113,Concho Business Services Inc,2025-07-03,926.86,E015,P003061,2025-07-22,E017
+Vendor = employee,vendor shares bank or address with an employee,103293,V0018,Bosque Industrial Supply LP,2025-07-03,25857.34,E003,P003483,2025-08-19,E017
+Vendor = employee,vendor shares bank or address with an employee,103387,V0113,Concho Business Services Inc,2025-07-11,2478.93,E010,P003186,2025-07-29,E017
+Vendor = employee,vendor shares bank or address with an employee,103543,V0018,Bosque Industrial Supply LP,2025-07-21,13127.82,E003,P003785,2025-09-04,E017
+Vendor = employee,vendor shares bank or address with an employee,103733,V0112,Pecos Ridge Supply Co,2025-07-31,1409.24,E014,P003960,2025-09-16,E018
+Vendor = employee,vendor shares bank or address with an employee,103865,V0111,Frio Valley Consulting LLC,2025-08-07,1498.44,E013,P004103,2025-09-23,E018
+Vendor = employee,vendor shares bank or address with an employee,104084,V0018,Bosque Industrial Supply LP,2025-08-20,2550.29,E007,P004322,2025-10-07,E016
+Vendor = employee,vendor shares bank or address with an employee,104091,V0111,Frio Valley Consulting LLC,2025-08-20,1112.58,E009,P004324,2025-10-07,E016
+Vendor = employee,vendor shares bank or address with an employee,104385,V0113,Concho Business Services Inc,2025-09-05,2480.16,E013,P004151,2025-09-23,E018
+Vendor = employee,vendor shares bank or address with an employee,104539,V0018,Bosque Industrial Supply LP,2025-09-15,16488.4,E002,P004774,2025-10-30,E017
+Vendor = employee,vendor shares bank or address with an employee,104615,V0112,Pecos Ridge Supply Co,2025-09-18,1772.96,E008,P004837,2025-11-04,E018
+Vendor = employee,vendor shares bank or address with an employee,104654,V0018,Bosque Industrial Supply LP,2025-09-22,938.95,E013,P004909,2025-11-06,E016
+Vendor = employee,vendor shares bank or address with an employee,104690,V0112,Pecos Ridge Supply Co,2025-09-23,2296.19,E015,P004952,2025-11-13,E016
+Vendor = employee,vendor shares bank or address with an employee,104710,V0112,Pecos Ridge Supply Co,2025-09-24,2350.31,E015,P004957,2025-11-13,E016
+Vendor = employee,vendor shares bank or address with an employee,104932,V0112,Pecos Ridge Supply Co,2025-10-06,2422.62,E011,P005154,2025-11-20,E017
+Vendor = employee,vendor shares bank or address with an employee,105006,V0113,Concho Business Services Inc,2025-10-09,2102.44,E011,P004763,2025-10-28,E017
+Vendor = employee,vendor shares bank or address with an employee,105112,V0018,Bosque Industrial Supply LP,2025-10-16,3668.95,E006,P005290,2025-12-02,E016
+Vendor = employee,vendor shares bank or address with an employee,105205,V0113,Concho Business Services Inc,2025-10-22,1390.27,E011,P004943,2025-11-06,E016
+Vendor = employee,vendor shares bank or address with an employee,105231,V0111,Frio Valley Consulting LLC,2025-10-23,1669.97,E010,P005478,2025-12-09,E017
+Vendor = employee,vendor shares bank or address with an employee,105460,V0018,Bosque Industrial Supply LP,2025-11-04,14044.58,E003,P005669,2025-12-23,E016
+Vendor = employee,vendor shares bank or address with an employee,105561,V0018,Bosque Industrial Supply LP,2025-11-10,1499.97,E015,P005720,2025-12-30,E016
+Vendor = employee,vendor shares bank or address with an employee,105565,V0018,Bosque Industrial Supply LP,2025-11-10,12148.58,E002,P005723,2025-12-30,E018
+Vendor = employee,vendor shares bank or address with an employee,105586,V0018,Bosque Industrial Supply LP,2025-11-10,4057.38,E004,P005731,2025-12-30,E018
+Vendor = employee,vendor shares bank or address with an employee,105598,V0018,Bosque Industrial Supply LP,2025-11-12,32067.27,E003,P005732,2025-12-30,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,100017,V0003,Medina Machine Works LP,2025-01-02,8893.27,E006,P000072,2025-02-04,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,100046,V0003,Medina Machine Works LP,2025-01-03,7673.74,E007,P000093,2025-02-04,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,100047,V0003,Medina Machine Works LP,2025-01-03,4603.52,E004,P000094,2025-02-04,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,100053,V0003,Medina Machine Works LP,2025-01-03,4673.83,E004,P000099,2025-02-04,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,100106,V0003,Medina Machine Works LP,2025-01-07,9197.38,E007,P000141,2025-02-06,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,100110,V0003,Medina Machine Works LP,2025-01-07,4107.43,E004,P000142,2025-02-06,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,100119,V0003,Medina Machine Works LP,2025-01-08,9771.51,E007,P000162,2025-02-11,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,100138,V0003,Medina Machine Works LP,2025-01-08,6782.07,E005,P000170,2025-02-11,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,100240,V0003,Medina Machine Works LP,2025-01-14,8170.94,E007,P000235,2025-02-13,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,100347,V0003,Medina Machine Works LP,2025-01-17,2459.48,E008,P000320,2025-02-18,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,100394,V0003,Medina Machine Works LP,2025-01-22,7426.56,E004,P000409,2025-02-25,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,100437,V0003,Medina Machine Works LP,2025-01-24,4266.61,E004,P000433,2025-02-25,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,100614,V0003,Medina Machine Works LP,2025-02-04,3098.56,E007,P000593,2025-03-06,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,100667,V0003,Medina Machine Works LP,2025-02-06,9437.47,E005,P000663,2025-03-11,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,100677,V0003,Medina Machine Works LP,2025-02-06,9868.4,E007,P000668,2025-03-11,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,100782,V0003,Medina Machine Works LP,2025-02-13,4358.59,E005,P000791,2025-03-18,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,100784,V0003,Medina Machine Works LP,2025-02-13,7478.76,E006,P000793,2025-03-18,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,100815,V0003,Medina Machine Works LP,2025-02-14,2767.79,E005,P000810,2025-03-18,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,100940,V0003,Medina Machine Works LP,2025-02-24,7686.58,E004,P000961,2025-03-27,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,100964,V0003,Medina Machine Works LP,2025-02-25,4166.58,E007,P000973,2025-03-27,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,101026,V0003,Medina Machine Works LP,2025-02-27,7094.59,E007,P001049,2025-04-01,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,101082,V0003,Medina Machine Works LP,2025-03-03,3682.98,E004,P001090,2025-04-03,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,101086,V0003,Medina Machine Works LP,2025-03-03,9856.06,E007,P001092,2025-04-03,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,101110,V0003,Medina Machine Works LP,2025-03-03,7771.36,E005,P001105,2025-04-03,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,101139,V0003,Medina Machine Works LP,2025-03-04,8331.35,E007,P001122,2025-04-03,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,101207,V0003,Medina Machine Works LP,2025-03-07,4775.25,E007,P001194,2025-04-08,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,101231,V0003,Medina Machine Works LP,2025-03-10,9420.85,E005,P001235,2025-04-10,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,101232,V0003,Medina Machine Works LP,2025-03-10,9821.97,E006,P001236,2025-04-10,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,101337,V0003,Medina Machine Works LP,2025-03-13,9561.75,E005,P001340,2025-04-15,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,101502,V0003,Medina Machine Works LP,2025-03-24,9757.12,E006,P001497,2025-04-24,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,101512,V0003,Medina Machine Works LP,2025-03-24,8447.54,E004,P001502,2025-04-24,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,101561,V0003,Medina Machine Works LP,2025-03-26,4337.59,E005,P001571,2025-04-29,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,101586,V0003,Medina Machine Works LP,2025-03-27,9244.04,E007,P001587,2025-04-29,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,101626,V0003,Medina Machine Works LP,2025-03-31,6345.5,E006,P001619,2025-05-01,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,101658,V0003,Medina Machine Works LP,2025-04-01,3394.88,E007,P001633,2025-05-01,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,101886,V0003,Medina Machine Works LP,2025-04-15,9164.34,E007,P001878,2025-05-15,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,102021,V0003,Medina Machine Works LP,2025-04-23,7194.91,E005,P002049,2025-05-27,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,102281,V0003,Medina Machine Works LP,2025-05-07,4352.06,E006,P002299,2025-06-10,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,102346,V0003,Medina Machine Works LP,2025-05-09,3850.84,E005,P002333,2025-06-10,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,102358,V0003,Medina Machine Works LP,2025-05-12,7585.64,E007,P002358,2025-06-12,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,102538,V0003,Medina Machine Works LP,2025-05-21,7518.15,E005,P002531,2025-06-24,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,102665,V0003,Medina Machine Works LP,2025-05-29,6312.07,E005,P002672,2025-07-01,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,102673,V0003,Medina Machine Works LP,2025-05-29,9808.94,E004,P002676,2025-07-01,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,102741,V0003,Medina Machine Works LP,2025-06-03,4168.34,E007,P002735,2025-07-03,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,102756,V0003,Medina Machine Works LP,2025-06-03,4282.35,E004,P002743,2025-07-03,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,102765,V0003,Medina Machine Works LP,2025-06-03,8938.89,E007,P002748,2025-07-03,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,102766,V0003,Medina Machine Works LP,2025-06-03,9315.46,E004,P002749,2025-07-03,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,102776,V0003,Medina Machine Works LP,2025-06-04,4837.56,E007,P002803,2025-07-08,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,102789,V0003,Medina Machine Works LP,2025-06-04,8402.92,E005,P002807,2025-07-08,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,102835,V0003,Medina Machine Works LP,2025-06-06,4268.88,E007,P002826,2025-07-08,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,102892,V0003,Medina Machine Works LP,2025-06-10,4474.4,E006,P002870,2025-07-10,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,102901,V0003,Medina Machine Works LP,2025-06-11,9253.48,E004,P002910,2025-07-15,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,102914,V0003,Medina Machine Works LP,2025-06-11,7461.0,E004,P002917,2025-07-15,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,102956,V0003,Medina Machine Works LP,2025-06-13,4962.84,E005,P002933,2025-07-15,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,102960,V0003,Medina Machine Works LP,2025-06-13,7296.93,E007,P002935,2025-07-15,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,103270,V0003,Medina Machine Works LP,2025-07-02,7290.24,E006,P003270,2025-08-05,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,103278,V0003,Medina Machine Works LP,2025-07-02,8419.55,E007,P003275,2025-08-05,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,103290,V0003,Medina Machine Works LP,2025-07-03,9111.74,E006,P003279,2025-08-05,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,103300,V0003,Medina Machine Works LP,2025-07-03,4453.66,E006,P003284,2025-08-05,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,103528,V0003,Medina Machine Works LP,2025-07-18,4945.61,E005,P003531,2025-08-19,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,103579,V0003,Medina Machine Works LP,2025-07-22,9290.6,E004,P003584,2025-08-21,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,103652,V0003,Medina Machine Works LP,2025-07-25,4593.36,E006,P003644,2025-08-26,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,103730,V0003,Medina Machine Works LP,2025-07-31,6098.38,E005,P003740,2025-09-02,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,103817,V0003,Medina Machine Works LP,2025-08-05,4930.94,E004,P003808,2025-09-04,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,103907,V0003,Medina Machine Works LP,2025-08-11,7561.87,E004,P003907,2025-09-11,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,103925,V0003,Medina Machine Works LP,2025-08-11,4493.62,E005,P003915,2025-09-11,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,103986,V0003,Medina Machine Works LP,2025-08-14,7893.32,E004,P003994,2025-09-16,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,104100,V0003,Medina Machine Works LP,2025-08-20,9407.6,E004,P004120,2025-09-23,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,104139,V0003,Medina Machine Works LP,2025-08-22,5610.81,E007,P004139,2025-09-23,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,104251,V0003,Medina Machine Works LP,2025-08-28,4090.77,E007,P004254,2025-09-30,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,104444,V0003,Medina Machine Works LP,2025-09-09,7864.48,E006,P004440,2025-10-09,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,104450,V0003,Medina Machine Works LP,2025-09-10,4210.3,E007,P004476,2025-10-14,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,104501,V0003,Medina Machine Works LP,2025-09-12,4977.62,E006,P004500,2025-10-14,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,104505,V0003,Medina Machine Works LP,2025-09-12,7798.59,E007,P004501,2025-10-14,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,104605,V0003,Medina Machine Works LP,2025-09-18,7893.72,E006,P004607,2025-10-21,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,104728,V0003,Medina Machine Works LP,2025-09-24,8666.14,E004,P004726,2025-10-28,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,104793,V0003,Medina Machine Works LP,2025-09-29,8466.08,E006,P004783,2025-10-30,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,104871,V0003,Medina Machine Works LP,2025-10-02,7596.0,E005,P004866,2025-11-04,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,104900,V0003,Medina Machine Works LP,2025-10-03,8845.84,E005,P004884,2025-11-04,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,104930,V0003,Medina Machine Works LP,2025-10-06,8034.88,E004,P004923,2025-11-06,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,104936,V0003,Medina Machine Works LP,2025-10-07,7026.0,E004,P004926,2025-11-06,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,104970,V0003,Medina Machine Works LP,2025-10-08,7464.28,E005,P004984,2025-11-13,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,104977,V0003,Medina Machine Works LP,2025-10-08,8987.02,E006,P004989,2025-11-13,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,104981,V0003,Medina Machine Works LP,2025-10-08,4452.05,E004,P004991,2025-11-13,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,105118,V0003,Medina Machine Works LP,2025-10-16,6915.0,E006,P005115,2025-11-18,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,105120,V0003,Medina Machine Works LP,2025-10-17,8824.72,E006,P005116,2025-11-18,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,105145,V0003,Medina Machine Works LP,2025-10-17,1923.29,E012,P005132,2025-11-18,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,105156,V0003,Medina Machine Works LP,2025-10-20,4475.76,E004,P005158,2025-11-20,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,105344,V0003,Medina Machine Works LP,2025-10-29,9570.49,E007,P005337,2025-12-02,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,105399,V0003,Medina Machine Works LP,2025-10-31,9485.36,E005,P005368,2025-12-02,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,105456,V0003,Medina Machine Works LP,2025-11-04,9426.41,E006,P005444,2025-12-04,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,105470,V0003,Medina Machine Works LP,2025-11-04,4690.8,E005,P005452,2025-12-04,E018
+Benford vendor,vendor's amounts fail Benford first-digit test,105646,V0003,Medina Machine Works LP,2025-11-13,7561.66,E005,P005615,2025-12-16,E017
+Benford vendor,vendor's amounts fail Benford first-digit test,105679,V0003,Medina Machine Works LP,2025-11-17,9625.01,E005,P005644,2025-12-18,E016
+Benford vendor,vendor's amounts fail Benford first-digit test,105764,V0003,Medina Machine Works LP,2025-11-20,7078.95,E004,P005710,2025-12-23,E016

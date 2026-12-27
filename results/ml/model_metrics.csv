@@ -1,0 +1,3 @@
+model,roc_auc,average_precision,precision_top50,precision_top100,precision_top300
+Isolation Forest (no labels),0.936,0.59,0.72,0.7,0.597
+"Gradient boosting (planted labels, held-out vendors)",0.916,0.63,0.96,0.78,0.553

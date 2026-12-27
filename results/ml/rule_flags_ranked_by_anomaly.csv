@@ -1,0 +1,2 @@
+rule_flagged_invoices,true_among_rule_flags,precision_all_rule_flags,precision_top50_rule_flags_by_score,precision_top100_rule_flags_by_score
+283,254,0.898,0.98,0.97

@@ -1,0 +1,9 @@
+test,description,unit,flagged,true_hits,false_positives,fp_that_are_other_planted_fraud,planted,precision,recall
+T1_duplicate_invoices,Duplicate invoices,invoice pairs,20,20,0,0,20,1.0,1.0
+T2_round_dollar_payments,Round-dollar payments,payments,59,35,24,0,35,0.593,1.0
+T2b_round_dollar_excl_recurring,"Round-dollar, recurring contracts removed",payments,35,35,0,0,35,1.0,1.0
+T3_weekend_holiday_postings,Weekend / holiday postings,payments,31,28,3,0,28,0.903,1.0
+T4_split_under_approval_limit,Split invoices under approval limit,invoices,42,32,10,8,32,0.762,1.0
+T5_vendor_employee_match,Vendor matches employee bank/address,vendors,4,3,1,0,3,0.75,1.0
+T6_paid_before_vendor_created,Paid before vendor was created,payments,7,7,0,0,7,1.0,1.0
+T7b_benford_by_vendor,Benford first-digit test by vendor,vendors,1,1,0,0,1,1.0,1.0
