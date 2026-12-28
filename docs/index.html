@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AP Fraud Analytics | Krishna Uppalapati</title>
+<meta name="description" content="Forensic accounts-payable analytics: 7 SQL fraud tests, an anomaly model and drafted case notes on a synthetic $17.2M ledger.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="viz-root">
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Forensic accounts-payable analytics</p>
+    <h1>Where is the fraud in $17.2M of vendor payments?</h1>
+    <p class="lede">I tested every invoice of a fictional manufacturer's year with seven SQL fraud tests, ranked the results with an anomaly model, and drafted a case note for each lead. Click any lead to see why it was flagged and what I would check next, or run the tests on your own invoice file.</p>
+    <p class="notice"><strong>All data is synthetic.</strong> Bluebonnet Fabrication Co., its people, vendors and bank accounts are made up. I planted 254 fraudulent invoices with an answer key, so every number below can be checked.</p>
+    <nav class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-tab="overview">Overview</button>
+      <button role="tab" aria-selected="false" data-tab="queue">Review queue</button>
+      <button role="tab" aria-selected="false" data-tab="upload">Test your own file</button>
+      <a class="tab-link" href="https://github.com/MoonKnight-96/AP-Fraud-Analytics">Code on GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="overview" class="panel" role="tabpanel">
+    <div class="tiles" id="tiles"></div>
+
+    <div class="grid2">
+      <div class="card">
+        <h2>How each test performed</h2>
+        <p class="sub">Precision is the share of flags that were planted fraud. Recall is the share of planted items the test found.</p>
+        <div class="table-wrap"><table id="tests-table"></table></div>
+      </div>
+      <div class="card">
+        <h2>Invoices flagged, by test</h2>
+        <p class="sub">One invoice can be flagged by more than one test.</p>
+        <div id="flags-chart" class="chart"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Amount against anomaly score, all 5,781 invoices</h2>
+      <p class="sub">The anomaly model never saw the rules or the answer key. High scores with no rule hit are the leads the rules alone would miss. Click a point to open it in the review queue.</p>
+      <div class="legend" id="scatter-legend"></div>
+      <div id="scatter" class="chart chart-tall"></div>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <h2>Benford's law, all invoices</h2>
+        <p class="sub" id="benford-sub"></p>
+        <div class="legend" id="benford-legend"></div>
+        <div id="benford-chart" class="chart"></div>
+      </div>
+      <div class="card">
+        <h2>What the anomaly model catches</h2>
+        <p class="sub">Share of each planted scheme inside the model's top 300. It finds what shows in the numbers and misses what needs a lookup, which is why it runs alongside the SQL tests.</p>
+        <div id="pattern-chart" class="chart"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="queue" class="panel" role="tabpanel" hidden>
+    <div class="filters">
+      <label>Test
+        <select id="f-test"><option value="">Any rule</option></select>
+      </label>
+      <label>Show
+        <select id="f-source">
+          <option value="all">Rule hits and model leads</option>
+          <option value="rules">Rule hits only</option>
+          <option value="model">Model leads only (no rule hit)</option>
+        </select>
+      </label>
+      <label>Sort
+        <select id="f-sort">
+          <option value="rank">Anomaly rank</option>
+          <option value="amount">Amount, largest first</option>
+          <option value="date">Invoice date</option>
+        </select>
+      </label>
+      <label class="grow">Search
+        <input id="f-search" type="search" placeholder="Vendor, invoice number or ID">
+      </label>
+    </div>
+    <p class="sub" id="queue-count"></p>
+    <div class="queue-layout">
+      <div class="table-wrap queue-list"><table id="queue-table"></table></div>
+      <aside class="card detail" id="detail"><p class="sub">Pick an invoice to see its case note.</p></aside>
+    </div>
+  </section>
+
+  <section id="upload" class="panel" role="tabpanel" hidden>
+    <div class="card">
+      <h2>Run the tests on an invoice file</h2>
+      <p>Choose a CSV with one row per invoice. It stays in your browser: nothing is uploaded anywhere.</p>
+      <p class="sub">Needed columns: <code>invoice_id, vendor_id, invoice_number, invoice_date, amount</code>. Optional: <code>vendor_name</code>, <code>payment_date</code> (used for the round-dollar and weekend tests), and <code>approver_id</code> with <code>approval_limit</code> (needed for the split-purchase test). Dates as YYYY-MM-DD.</p>
+      <div class="upload-row">
+        <input type="file" id="file" accept=".csv,text/csv">
+        <button id="use-sample" class="btn">Use the sample file</button>
+        <a href="sample_invoices.csv" download class="btn ghost">Download the sample</a>
+      </div>
+      <p class="sub">The vendor-employee match and paid-before-setup tests need the vendor and employee master files, so they only run in the SQL version.</p>
+    </div>
+    <div id="upload-results"></div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Built by Krishna Uppalapati with SQLite, Python and scikit-learn. The page is plain HTML and JavaScript and reads <code>data.json</code>, which <code>scripts/build_dashboard_data.py</code> builds from the project's results.</p>
+</footer>
+<div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+</div>
+<script src="tests.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

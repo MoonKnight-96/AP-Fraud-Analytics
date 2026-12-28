@@ -120,3 +120,15 @@ def test_normal_amounts_follow_benford(con):
     assert len(rows) == 9
     mad = sum(abs(float(r["actual_share"]) - float(r["expected_share"])) for r in rows) / 9
     assert mad < 0.006  # Nigrini "close conformity"
+
+
+# ------------------------------------------------------------- dashboard
+def test_dashboard_data_matches_results():
+    import json
+    with open(os.path.join(ROOT, "docs", "data.json"), encoding="utf-8") as f:
+        d = json.load(f)
+    s = d["summary"]
+    assert (s["invoices"], s["flagged_invoices"], s["flagged_true"], s["planted_invoices"]) == (5781, 283, 254, 254)
+    assert len(d["points"]) == 5781
+    assert sum(1 for q in d["queue"] if q["rule_hits"]) == 283
+    assert all(q["why"] and q["next_steps"] for q in d["queue"])

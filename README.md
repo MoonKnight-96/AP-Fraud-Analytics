@@ -4,6 +4,8 @@ A forensic review of one year of vendor payments at a fictional manufacturer, **
 
 My background is in internal controls and SOX testing, where most of the work is sampling. I built this project to see what changes when you test every transaction instead, and how much a simple anomaly model adds on top of rule-based tests.
 
+**Live dashboard:** [moonknight-96.github.io/AP-Fraud-Analytics](https://moonknight-96.github.io/AP-Fraud-Analytics/). It shows how each test performed, plots every invoice by amount and anomaly score, lets you click through the review queue to read the case note for each lead, and runs the tests in your browser on any invoice CSV you choose (the file never leaves your computer).
+
 > **All data is synthetic.** The company, people, vendors, addresses and bank accounts are made up by `scripts/generate_data.py`. Bank accounts use an obviously fake `FAKEBK-` format.
 
 ## How to run it
@@ -12,6 +14,7 @@ My background is in internal controls and SOX testing, where most of the work is
 2. **SQL only, no installs:** `python3 scripts/run_tests.py` (Python 3.8+ standard library). Or open `data/ap_fraud.db` in `sqlite3` or DB Browser for SQLite and run any test from `sql/fraud_tests.sql`.
 3. **Rebuild the data (optional):** `python3 scripts/generate_data.py` recreates the same dataset (fixed random seed).
 4. **ML layer:** `python3 -m pip install -r requirements.txt`, then `python3 ml/ml_layer.py`. Results land in `results/ml/`.
+5. **Dashboard:** `python3 scripts/build_dashboard_data.py` packs the results into `docs/data.json`. To open the page locally, run `python3 -m http.server -d docs 8000` and go to `http://localhost:8000` (opening the file directly will not load the data). The browser version of the tests is in `docs/tests.js`; it matches the SQL counts on the sample file, except the weekend test, which skips the holiday list (27 weekend payments against 31 weekend and holiday payments in SQL).
 
 ## Tests
 
@@ -114,7 +117,8 @@ Load `results/ml/scored_invoices.csv` (one row per invoice with rule hits, anoma
 ```
 data/          CSV tables and ap_fraud.db (SQLite)
 sql/           fraud_tests.sql, one commented test per pattern
-scripts/       generate_data.py, data_quality_checks.py, run_tests.py (standard library only)
+scripts/       generate_data.py, data_quality_checks.py, run_tests.py, build_dashboard_data.py (standard library only)
+docs/          the dashboard: index.html, app.js, tests.js, data.json, sample_invoices.csv
 tests/         pytest checks on data quality and every fraud test
 ml/            ml_layer.py (Isolation Forest, gradient boosting, case notes)
 results/       every test's output, all_flags.csv, test_summary.csv, data_quality_report.csv
